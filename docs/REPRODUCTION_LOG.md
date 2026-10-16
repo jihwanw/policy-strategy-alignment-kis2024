@@ -20,3 +20,11 @@ Code changes relative to the scripts that produced the article (all listed in th
 absolute paths → repository-relative; ECOS key → environment variable with archived fallback; mislabelled display labels
 and comments → wording from the codebook/questionnaire; pca_validation.py: varimax rotation and CFA χ²/df/AGFI outputs
 restored, SRMR print made robust, placeholder fallback removed. No estimation logic was changed.
+
+## 2026-10-16 — results document and README summary generated from the results files
+`code/make_results_md.py` writes `docs/RESULTS.md` (15 sections: every table of the article that the archived JSON files
+support, each with its source file and key), converts the four figures to `figures/png/` (pdftoppm, 150 dpi) and fills the
+"Study at a glance" block of the README between `GLANCE:BEGIN/END` markers. No number in these documents is typed by hand;
+the study description is written in the author's own words (the article text is not reproduced). Tables whose values are
+not in any results file (the Table 5 correlation matrix, the Table A.1 descriptive statistics, the support-sub-sample
+columns of Table 3 and the SE/p of the portfolio-alignment row of Table 10) are not generated.
