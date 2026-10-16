@@ -1,5 +1,5 @@
 {
- "source_json": "Revision-02/results/revision02_required_analyses.json",
+ "source_json": "results/revision02_required_analyses.json",
  "json_key": "psm.smd_before / psm.smd_after",
  "tick_label_changes": {
   "rnd_personnel": "innov_ongoing",

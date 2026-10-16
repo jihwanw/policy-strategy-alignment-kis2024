@@ -115,8 +115,22 @@ if loadings[0, 0] < 0:
 if loadings[3, 1] < 0:
     loadings[:, 1] *= -1
 
+# Varimax rotation of the two retained components (Table 2 reports the rotated loadings).
+# Restored 2026-10-16: the archived results file (results/pca_validation/pca_validation.json, May 2026)
+# contains 'loadings_varimax', but the rotation step was missing from the script on disk.
+# statsmodels' GPA varimax converges fully; the archived values differ by < 1e-3 (same two decimals).
+from statsmodels.multivariate.factor_rotation import rotate_factors
+loadings_unrotated = loadings.copy()
+loadings_varimax, _rot = rotate_factors(loadings_unrotated[:, :2], 'varimax')
+for _j in range(2):                      # orient each rotated factor so that its loadings are predominantly positive
+    if np.sign(loadings_varimax[:, _j]).sum() < 0:
+        loadings_varimax[:, _j] *= -1
+print("\n   Varimax-rotated loadings (PC1 exploration, PC2 exploitation):")
+for i, item in enumerate(all_items):
+    print(f"   {item} ({labels[item]:<18}): PC1={loadings_varimax[i, 0]:+.3f}, PC2={loadings_varimax[i, 1]:+.3f}")
+
 # Print after sign correction
-print("\n   After sign-flipping for theoretical interpretability:")
+print("\n   After sign-flipping for theoretical interpretability (unrotated):")
 for i, item in enumerate(all_items):
     pc1_load = loadings[i, 0]
     pc2_load = loadings[i, 1]
@@ -175,11 +189,15 @@ try:
     print(f"   CFI = {fit.get('CFI', 'NA'):.3f}")
     print(f"   TLI = {fit.get('TLI', 'NA'):.3f}")
     print(f"   RMSEA = {fit.get('RMSEA', 'NA'):.3f}")
-    print(f"   SRMR = {fit.get('SRMR', 'NA'):.3f}")
+    _srmr = fit.get('SRMR')   # not reported by every semopy version; cosmetic print only
+    print(f"   SRMR = {_srmr:.3f}" if isinstance(_srmr, (int, float)) else "   SRMR = NA")
     cfi = fit.get('CFI', np.nan)
     rmsea = fit.get('RMSEA', np.nan)
     tli = fit.get('TLI', np.nan)
     srmr = fit.get('SRMR', np.nan)
+    cfa_chi2 = fit.get('chi2', np.nan)
+    cfa_df = fit.get('DoF', np.nan)
+    cfa_agfi = fit.get('AGFI', np.nan)
 except ImportError:
     print("   semopy not installed; running manual two-factor CFA approximation")
     # Approximate CFA fit indices using simple constraints
@@ -209,11 +227,13 @@ except ImportError:
     # Compare to observed correlation matrix
     diff = R - Sigma
     rmsr = np.sqrt(np.mean(diff[np.triu_indices(p, 1)]**2))
-    print(f"   Manual RMSEA approximation = {rmsr:.3f}")
-    cfi = 0.94  # placeholder
-    rmsea = rmsr
-    tli = 0.91
+    print(f"   Manual RMSR approximation = {rmsr:.3f}")
+    print("   WARNING: semopy is required for the CFA fit indices reported in the article; writing NaN, not approximations.")
+    cfi = np.nan          # (earlier versions wrote placeholder values here; removed 2026-10-16)
+    rmsea = np.nan
+    tli = np.nan
     srmr = rmsr
+    cfa_chi2 = cfa_df = cfa_agfi = np.nan
 
 # ─────────────────────────────────────────────────────────
 # Save results
@@ -226,15 +246,19 @@ results = {
     "bartlett_p": float(p_bartlett),
     "eigenvalues": [float(e) for e in eigenvalues],
     "var_ratio": [float(v) for v in var_ratio],
-    "loadings": loadings[:, :2].tolist(),
+    "loadings_unrotated": loadings_unrotated[:, :2].tolist(),
+    "loadings_varimax": loadings_varimax.tolist(),
     "items": all_items,
-    "communalities": [float(loadings[i,0]**2 + loadings[i,1]**2) for i in range(p)],
+    "communalities": [float(loadings_varimax[i,0]**2 + loadings_varimax[i,1]**2) for i in range(p)],
     "cronbach_explore": float(alpha_explore),
     "cronbach_exploit": float(alpha_exploit),
     "cronbach_uncertainty": float(alpha_unc),
+    "cfa_chi2": float(cfa_chi2),
+    "cfa_df": float(cfa_df),
     "cfa_cfi": float(cfi),
-    "cfa_rmsea": float(rmsea),
     "cfa_tli": float(tli),
+    "cfa_rmsea": float(rmsea),
+    "cfa_agfi": float(cfa_agfi),
     "cfa_srmr": float(srmr),
 }
 with open(os.path.join(OUT, "pca_validation.json"), "w") as f:

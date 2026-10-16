@@ -28,7 +28,8 @@ fetches them when `ECOS_API_KEY` is set and otherwise uses the archived 2021–2
 | 1 | `code/revision02_required_analyses.py` | `results/revision02_required_analyses.json`, `results/REQUIRED_ANALYSIS_RESULTS.md` | sample flow (Tables 3–4), baseline vs preferred Heckman estimates (Tables 6–7), price-item sensitivity (Table 9 / B.2), PSM with comparison-firm reuse (Section 5.10, Table B.3, data for Fig. 4), macro rescaling check (Appendix C) |
 | 2 | `code/revision02_inference_upgrades.py` | `results/revision02_inference_upgrades.json` | bootstrap SE of the two-stage estimator and leave-one-out industry support rate (Section 5.1 inference checks); unified-model covariance for Fig. 2 |
 | 3 | `code/revision_analyses.py` | `results/revision_analyses/revision_analyses_results.json` | alternative selection equations (Table 8, Table E.1), tax-incentive reclassification (Table B.1), unified interaction model (Table 11), quadratic ambidextrous model (Table 12), portfolio analyses (Table 13, Section 5.11), IV first stage (Table B.4), Oster δ* (Table B.5) |
-| 4 | `code/pca_validation.py`, `code/efa_validation.py` | `results/pca_validation/*.json` | PCA / reliability / CFA of the strategy items (Table 2, Section 3.3, Appendix D) |
+| 4 | `code/pca_validation.py` | `results/pca_validation/pca_validation.json` | PCA (varimax), KMO/Bartlett, Cronbach's α and the semopy CFA of the strategy items (Table 2, Section 3.3, Appendix D); see the note on the archived file below |
+| 4b | `code/efa_validation.py` | `results/pca_validation/efa_varimax_ml.json` | maximum-likelihood EFA cross-check (needs the `factor_analyzer` package); its output was not archived and no statistic in the article is taken from it |
 | 5 | `code/first_stage_validation.py` | `results/first_stage_validation/first_stage_coefs.json` | first-stage Wald statistics quoted in Section 4.1 |
 | 6 | `code/generate_revision02_figure3.py`, `code/generate_revision02_figures4_6.py` | `figures/*.pdf` | Fig. 1 (`figure3_interactions`), Fig. 2 (`figure4_marginal_effects`), Fig. 3 (`figure5_ambidextrous_ushape`), Fig. 4 (`figure6_psm_balance`) — published numbering in parentheses differs from the historical file names |
 | 7 | `code/make_fig4_relabelled.py` | `figures/Fig4_psm_balance_relabelled.pdf/.png` | Fig. 4 with the six corrected axis labels supplied at proof stage (plot area pixel-identical to the accepted figure; see `figures/Fig4_relabelled_record.json`) |
@@ -40,6 +41,18 @@ fetches them when `ECOS_API_KEY` is set and otherwise uses the archived 2021–2
 
 A reproduction check is simply: run steps 1–5 in place and inspect `git status` / `git diff` — every result file
 is committed, so any numerical change is visible. All stochastic steps use `numpy.random.seed(42)`.
+`code/compare_json.py archived.json fresh.json` compares two result files numerically.
+
+**Verification on 2026-10-16** (macOS, Python 3.13, pandas 2.x, statsmodels 0.14, scikit-learn 1.x, semopy 2.x) against the
+archived files: steps 1, 2 and 8 reproduce byte-for-byte; step 3 reproduces all 134 numeric values exactly (the only change
+is a corrected text label for the ECOS series codes); step 5 reproduces to ~1e-14; the four published figures regenerate
+pixel-identically. Step 4 reproduces every statistic exactly (KMO, Bartlett, eigenvalues, unrotated loadings, α, CFA
+χ²/df/CFI/TLI/RMSEA/AGFI) except the varimax-rotated loadings: the archived rotation (May 2026) had not fully converged,
+and the fully converged statsmodels rotation differs by < 0.001 per loading, which moves two cells of Table 2 at the second
+decimal (Q1K1_1 on PC1: 0.01 → 0.00; Q1K1_4 on PC1: 0.12 → 0.11) and nothing else. The archived file is kept as the record
+of the published table; the fresh output is stored as `results/pca_validation/pca_validation_rerun_20261016.json`.
+The rotation step and the CFA χ²/df/AGFI outputs had been lost from `pca_validation.py` after the archived file was written
+and were restored on 2026-10-16; a placeholder fallback for the CFA indices (used only when semopy is missing) was removed.
 
 ## Variables
 
