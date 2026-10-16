@@ -12,11 +12,819 @@
    "Q1K2_1": "Codebook row repeats the Q1K1_10 description ('고객 맞춤형으로 특화된 상품에 초점을 둔 전략'); the questionnaire item 문1-2 ① is '상품(제품 또는 서비스)이 빠르게 구식이 되어버림'. Questionnaire wording is authoritative."
   }
  },
- "register_variables": {
-  "업종": {
+ "items": [
+  {
+   "variable": "Q1K1_1",
+   "item_text_ko": "귀사의 기존 상품(제품 또는 서비스)의 개선에 초점을 둔 전략",
+   "question_stem_ko": "지난 3년간(2021~2023년) 귀사는 아래의 전략들을 활용하였습니까? 각 전략이 귀사의 경제적 성과에 얼마나 중요하게 영향을 미쳤는지 중요도를 평가해 주십시오. (0 활용안함(해당없음), 1 매우낮음 ~ 5 매우높음)",
+   "codebook_question": "문1_01_1",
+   "codebook_description": "전략별 활용: 귀사의 기존 상품 개선에 초점을 둔 전략",
+   "values": [
+    "0. 활용안함 (해당없음)",
+    "1. 매우낮음",
+    "2. 낮음",
+    "3. 보통",
+    "4. 높음",
+    "5. 매우높음"
+   ],
+   "source": "codebook: KIS_2024_배포용(제조업).xlsx sheet 코드북 row 문1_01_1 (Q1K1_1); questionnaire: 혁신조사 2024(제조업) 설문지.pdf 문1-1 ①",
+   "short_label_en": "existing prod.",
+   "codebook_note": "item_text_ko is the full questionnaire wording; the codebook abbreviates it with the block prefix as: '전략별 활용: 귀사의 기존 상품 개선에 초점을 둔 전략'"
+  },
+  {
+   "variable": "Q1K1_2",
+   "item_text_ko": "완전히 새로운 상품의 출시에 초점을 둔 전략",
+   "question_stem_ko": "지난 3년간(2021~2023년) 귀사는 아래의 전략들을 활용하였습니까? 각 전략이 귀사의 경제적 성과에 얼마나 중요하게 영향을 미쳤는지 중요도를 평가해 주십시오. (0 활용안함(해당없음), 1 매우낮음 ~ 5 매우높음)",
+   "codebook_question": "문1_01_2",
+   "codebook_description": "전략별 활용: 완전히 새로운 상품의 출시에 초점을 둔 전략",
+   "values": [
+    "0. 활용안함 (해당없음)",
+    "1. 매우낮음",
+    "2. 낮음",
+    "3. 보통",
+    "4. 높음",
+    "5. 매우높음"
+   ],
+   "source": "codebook: KIS_2024_배포용(제조업).xlsx sheet 코드북 row 문1_01_2 (Q1K1_2); questionnaire: 혁신조사 2024(제조업) 설문지.pdf 문1-1 ②",
+   "short_label_en": "new products",
+   "codebook_note": "item_text_ko is the full questionnaire wording; the codebook abbreviates it with the block prefix as: '전략별 활용: 완전히 새로운 상품의 출시에 초점을 둔 전략'"
+  },
+  {
+   "variable": "Q1K1_3",
+   "item_text_ko": "상품의 가격을 낮추기 위한 전략(가격경쟁력)",
+   "question_stem_ko": "지난 3년간(2021~2023년) 귀사는 아래의 전략들을 활용하였습니까? 각 전략이 귀사의 경제적 성과에 얼마나 중요하게 영향을 미쳤는지 중요도를 평가해 주십시오. (0 활용안함(해당없음), 1 매우낮음 ~ 5 매우높음)",
+   "codebook_question": "문1_01_3",
+   "codebook_description": "전략별 활용: 상품의 가격을 낮추기 위한 전략(가격경쟁력)",
+   "values": [
+    "0. 활용안함 (해당없음)",
+    "1. 매우낮음",
+    "2. 낮음",
+    "3. 보통",
+    "4. 높음",
+    "5. 매우높음"
+   ],
+   "source": "codebook: KIS_2024_배포용(제조업).xlsx sheet 코드북 row 문1_01_3 (Q1K1_3); questionnaire: 혁신조사 2024(제조업) 설문지.pdf 문1-1 ③",
+   "short_label_en": "price comp.",
+   "codebook_note": "item_text_ko is the full questionnaire wording; the codebook abbreviates it with the block prefix as: '전략별 활용: 상품의 가격을 낮추기 위한 전략(가격경쟁력)'"
+  },
+  {
+   "variable": "Q1K1_4",
+   "item_text_ko": "상품의 품질을 높이기 위한 전략(품질경쟁력)",
+   "question_stem_ko": "지난 3년간(2021~2023년) 귀사는 아래의 전략들을 활용하였습니까? 각 전략이 귀사의 경제적 성과에 얼마나 중요하게 영향을 미쳤는지 중요도를 평가해 주십시오. (0 활용안함(해당없음), 1 매우낮음 ~ 5 매우높음)",
+   "codebook_question": "문1_01_4",
+   "codebook_description": "전략별 활용: 상품의 품질을 높이기 위한 전략(품질경쟁력)",
+   "values": [
+    "0. 활용안함 (해당없음)",
+    "1. 매우낮음",
+    "2. 낮음",
+    "3. 보통",
+    "4. 높음",
+    "5. 매우높음"
+   ],
+   "source": "codebook: KIS_2024_배포용(제조업).xlsx sheet 코드북 row 문1_01_4 (Q1K1_4); questionnaire: 혁신조사 2024(제조업) 설문지.pdf 문1-1 ④",
+   "short_label_en": "quality",
+   "codebook_note": "item_text_ko is the full questionnaire wording; the codebook abbreviates it with the block prefix as: '전략별 활용: 상품의 품질을 높이기 위한 전략(품질경쟁력)'"
+  },
+  {
+   "variable": "Q1K1_5",
+   "item_text_ko": "상품의 종류를 다양화하는 전략",
+   "question_stem_ko": "지난 3년간(2021~2023년) 귀사는 아래의 전략들을 활용하였습니까? 각 전략이 귀사의 경제적 성과에 얼마나 중요하게 영향을 미쳤는지 중요도를 평가해 주십시오. (0 활용안함(해당없음), 1 매우낮음 ~ 5 매우높음)",
+   "codebook_question": "문1_01_5",
+   "codebook_description": "전략별 활용: 상품의 종류를 다양화하는 전략",
+   "values": [
+    "0. 활용안함 (해당없음)",
+    "1. 매우낮음",
+    "2. 낮음",
+    "3. 보통",
+    "4. 높음",
+    "5. 매우높음"
+   ],
+   "source": "codebook: KIS_2024_배포용(제조업).xlsx sheet 코드북 row 문1_01_5 (Q1K1_5); questionnaire: 혁신조사 2024(제조업) 설문지.pdf 문1-1 ⑤",
+   "short_label_en": "diversification",
+   "codebook_note": "item_text_ko is the full questionnaire wording; the codebook abbreviates it with the block prefix as: '전략별 활용: 상품의 종류를 다양화하는 전략'"
+  },
+  {
+   "variable": "Q1K1_7",
+   "item_text_ko": "기존 고객층을 만족시키기 위한 전략",
+   "question_stem_ko": "지난 3년간(2021~2023년) 귀사는 아래의 전략들을 활용하였습니까? 각 전략이 귀사의 경제적 성과에 얼마나 중요하게 영향을 미쳤는지 중요도를 평가해 주십시오. (0 활용안함(해당없음), 1 매우낮음 ~ 5 매우높음)",
+   "codebook_question": "문1_01_7",
+   "codebook_description": "전략별 활용: 핵심 상품에 집중하는 전략",
+   "values": [
+    "0. 활용안함 (해당없음)",
+    "1. 매우낮음",
+    "2. 낮음",
+    "3. 보통",
+    "4. 높음",
+    "5. 매우높음"
+   ],
+   "source": "codebook: KIS_2024_배포용(제조업).xlsx sheet 코드북 row 문1_01_7 (Q1K1_7); questionnaire: 혁신조사 2024(제조업) 설문지.pdf 문1-1 ⑦",
+   "short_label_en": "existing cust.",
+   "codebook_erratum": "Codebook row repeats the Q1K1_6 description ('핵심 상품에 집중하는 전략'); the questionnaire item ⑦ is '기존 고객층을 만족시키기 위한 전략'. Questionnaire wording is authoritative.",
+   "codebook_note": "codebook row is a copy error; questionnaire wording is authoritative — Codebook row repeats the Q1K1_6 description ('핵심 상품에 집중하는 전략'); the questionnaire item ⑦ is '기존 고객층을 만족시키기 위한 전략'. Questionnaire wording is authoritative."
+  },
+  {
+   "variable": "Q1K1_8",
+   "item_text_ko": "새로운 고객층을 확보하기 위한 전략",
+   "question_stem_ko": "지난 3년간(2021~2023년) 귀사는 아래의 전략들을 활용하였습니까? 각 전략이 귀사의 경제적 성과에 얼마나 중요하게 영향을 미쳤는지 중요도를 평가해 주십시오. (0 활용안함(해당없음), 1 매우낮음 ~ 5 매우높음)",
+   "codebook_question": "문1_01_8",
+   "codebook_description": "전략별 활용: 새로운 고객층을 확보하기 위한 전략",
+   "values": [
+    "0. 활용안함 (해당없음)",
+    "1. 매우낮음",
+    "2. 낮음",
+    "3. 보통",
+    "4. 높음",
+    "5. 매우높음"
+   ],
+   "source": "codebook: KIS_2024_배포용(제조업).xlsx sheet 코드북 row 문1_01_8 (Q1K1_8); questionnaire: 혁신조사 2024(제조업) 설문지.pdf 문1-1 ⑧",
+   "short_label_en": "new customers",
+   "codebook_note": "item_text_ko is the full questionnaire wording; the codebook abbreviates it with the block prefix as: '전략별 활용: 새로운 고객층을 확보하기 위한 전략'"
+  },
+  {
+   "variable": "Q1K2_1",
+   "item_text_ko": "상품(제품 또는 서비스)이 빠르게 구식이 되어버림",
+   "question_stem_ko": "지난 3년간(2021~2023년) 아래의 각 시장 환경 상황이 귀사가 직면했던 상황을 얼마나 잘 설명하고 있는지 설명도를 평가해 주십시오. (0 해당없음, 1 매우낮음 ~ 5 매우높음)",
+   "codebook_question": "문1_02_1",
+   "codebook_description": "전략별 활용: 고객 맞춤형으로 특화된 상품에 초점을 둔 전략",
+   "values": [
+    "0. 해당없음",
+    "1. 매우낮음",
+    "2. 낮음",
+    "3. 보통",
+    "4. 높음",
+    "5. 매우높음"
+   ],
+   "source": "codebook: KIS_2024_배포용(제조업).xlsx sheet 코드북 row 문1_02_1 (Q1K2_1); questionnaire: 혁신조사 2024(제조업) 설문지.pdf 문1-2 ①",
+   "codebook_erratum": "Codebook row repeats the Q1K1_10 description ('고객 맞춤형으로 특화된 상품에 초점을 둔 전략'); the questionnaire item 문1-2 ① is '상품(제품 또는 서비스)이 빠르게 구식이 되어버림'. Questionnaire wording is authoritative.",
+   "codebook_note": "codebook row is a copy error; questionnaire wording is authoritative — Codebook row repeats the Q1K1_10 description ('고객 맞춤형으로 특화된 상품에 초점을 둔 전략'); the questionnaire item 문1-2 ① is '상품(제품 또는 서비스)이 빠르게 구식이 되어버림'. Questionnaire wording is authoritative."
+  },
+  {
+   "variable": "Q1K2_2",
+   "item_text_ko": "미래 기술 발전을 예측하기 어려움",
+   "question_stem_ko": "지난 3년간(2021~2023년) 아래의 각 시장 환경 상황이 귀사가 직면했던 상황을 얼마나 잘 설명하고 있는지 설명도를 평가해 주십시오. (0 해당없음, 1 매우낮음 ~ 5 매우높음)",
+   "codebook_question": "문1_02_2",
+   "codebook_description": "시장환경 상황: 미래 기술 발전을 예측하기 어려움",
+   "values": [
+    "0. 해당없음",
+    "1. 매우낮음",
+    "2. 낮음",
+    "3. 보통",
+    "4. 높음",
+    "5. 매우높음"
+   ],
+   "source": "codebook: KIS_2024_배포용(제조업).xlsx sheet 코드북 row 문1_02_2 (Q1K2_2); questionnaire: 혁신조사 2024(제조업) 설문지.pdf 문1-2 ②",
+   "codebook_note": "item_text_ko is the full questionnaire wording; the codebook abbreviates it with the block prefix as: '시장환경 상황: 미래 기술 발전을 예측하기 어려움'"
+  },
+  {
+   "variable": "Q1K2_3",
+   "item_text_ko": "경쟁사 상품들이 귀사의 상품들을 쉽게 대체함",
+   "question_stem_ko": "지난 3년간(2021~2023년) 아래의 각 시장 환경 상황이 귀사가 직면했던 상황을 얼마나 잘 설명하고 있는지 설명도를 평가해 주십시오. (0 해당없음, 1 매우낮음 ~ 5 매우높음)",
+   "codebook_question": "문1_02_3",
+   "codebook_description": "시장환경 상황: 경쟁사 상품들이 귀사의 상품들을 쉽게 대체함",
+   "values": [
+    "0. 해당없음",
+    "1. 매우낮음",
+    "2. 낮음",
+    "3. 보통",
+    "4. 높음",
+    "5. 매우높음"
+   ],
+   "source": "codebook: KIS_2024_배포용(제조업).xlsx sheet 코드북 row 문1_02_3 (Q1K2_3); questionnaire: 혁신조사 2024(제조업) 설문지.pdf 문1-2 ③",
+   "codebook_note": "item_text_ko is the full questionnaire wording; the codebook abbreviates it with the block prefix as: '시장환경 상황: 경쟁사 상품들이 귀사의 상품들을 쉽게 대체함'"
+  },
+  {
+   "variable": "Q1K2_4",
+   "item_text_ko": "새로운 경쟁사의 진입이 귀사의 시장 지위를 위협함",
+   "question_stem_ko": "지난 3년간(2021~2023년) 아래의 각 시장 환경 상황이 귀사가 직면했던 상황을 얼마나 잘 설명하고 있는지 설명도를 평가해 주십시오. (0 해당없음, 1 매우낮음 ~ 5 매우높음)",
+   "codebook_question": "문1_02_4",
+   "codebook_description": "시장환경 상황: 새로운 경쟁사의 진입이 귀사의 시장 지위를 위협합",
+   "values": [
+    "0. 해당없음",
+    "1. 매우낮음",
+    "2. 낮음",
+    "3. 보통",
+    "4. 높음",
+    "5. 매우높음"
+   ],
+   "source": "codebook: KIS_2024_배포용(제조업).xlsx sheet 코드북 row 문1_02_4 (Q1K2_4); questionnaire: 혁신조사 2024(제조업) 설문지.pdf 문1-2 ④",
+   "codebook_note": "item_text_ko is the full questionnaire wording; the codebook abbreviates it with the block prefix as: '시장환경 상황: 새로운 경쟁사의 진입이 귀사의 시장 지위를 위협합'"
+  },
+  {
+   "variable": "Q1K2_5",
+   "item_text_ko": "경쟁사의 행동을 예측하기 어려움",
+   "question_stem_ko": "지난 3년간(2021~2023년) 아래의 각 시장 환경 상황이 귀사가 직면했던 상황을 얼마나 잘 설명하고 있는지 설명도를 평가해 주십시오. (0 해당없음, 1 매우낮음 ~ 5 매우높음)",
+   "codebook_question": "문1_02_5",
+   "codebook_description": "시장환경 상황: 경쟁사의 행동을 예측하기 어려움",
+   "values": [
+    "0. 해당없음",
+    "1. 매우낮음",
+    "2. 낮음",
+    "3. 보통",
+    "4. 높음",
+    "5. 매우높음"
+   ],
+   "source": "codebook: KIS_2024_배포용(제조업).xlsx sheet 코드북 row 문1_02_5 (Q1K2_5); questionnaire: 혁신조사 2024(제조업) 설문지.pdf 문1-2 ⑤",
+   "codebook_note": "item_text_ko is the full questionnaire wording; the codebook abbreviates it with the block prefix as: '시장환경 상황: 경쟁사의 행동을 예측하기 어려움'"
+  },
+  {
+   "variable": "Q1K2_6",
+   "item_text_ko": "수요의 변화를 예측하기 어려움",
+   "question_stem_ko": "지난 3년간(2021~2023년) 아래의 각 시장 환경 상황이 귀사가 직면했던 상황을 얼마나 잘 설명하고 있는지 설명도를 평가해 주십시오. (0 해당없음, 1 매우낮음 ~ 5 매우높음)",
+   "codebook_question": "문1_02_6",
+   "codebook_description": "시장환경 상황: 수요의 변화를 예측하기 어려움",
+   "values": [
+    "0. 해당없음",
+    "1. 매우낮음",
+    "2. 낮음",
+    "3. 보통",
+    "4. 높음",
+    "5. 매우높음"
+   ],
+   "source": "codebook: KIS_2024_배포용(제조업).xlsx sheet 코드북 row 문1_02_6 (Q1K2_6); questionnaire: 혁신조사 2024(제조업) 설문지.pdf 문1-2 ⑥",
+   "codebook_note": "item_text_ko is the full questionnaire wording; the codebook abbreviates it with the block prefix as: '시장환경 상황: 수요의 변화를 예측하기 어려움'"
+  },
+  {
+   "variable": "Q1K2_7",
+   "item_text_ko": "해외 경쟁사들과의 경쟁이 치열함",
+   "question_stem_ko": "지난 3년간(2021~2023년) 아래의 각 시장 환경 상황이 귀사가 직면했던 상황을 얼마나 잘 설명하고 있는지 설명도를 평가해 주십시오. (0 해당없음, 1 매우낮음 ~ 5 매우높음)",
+   "codebook_question": "문1_02_7",
+   "codebook_description": "시장환경 상황: 해외 경쟁사들과의 경쟁이 치열함",
+   "values": [
+    "0. 해당없음",
+    "1. 매우낮음",
+    "2. 낮음",
+    "3. 보통",
+    "4. 높음",
+    "5. 매우높음"
+   ],
+   "source": "codebook: KIS_2024_배포용(제조업).xlsx sheet 코드북 row 문1_02_7 (Q1K2_7); questionnaire: 혁신조사 2024(제조업) 설문지.pdf 문1-2 ⑦",
+   "codebook_note": "item_text_ko is the full questionnaire wording; the codebook abbreviates it with the block prefix as: '시장환경 상황: 해외 경쟁사들과의 경쟁이 치열함'"
+  },
+  {
+   "variable": "Q1K2_8",
+   "item_text_ko": "가격 인상이 고객의 손실을 초래함",
+   "question_stem_ko": "지난 3년간(2021~2023년) 아래의 각 시장 환경 상황이 귀사가 직면했던 상황을 얼마나 잘 설명하고 있는지 설명도를 평가해 주십시오. (0 해당없음, 1 매우낮음 ~ 5 매우높음)",
+   "codebook_question": "문1_02_8",
+   "codebook_description": "시장환경 상황: 가격 인상이 고객의 손실을 초래함",
+   "values": [
+    "0. 해당없음",
+    "1. 매우낮음",
+    "2. 낮음",
+    "3. 보통",
+    "4. 높음",
+    "5. 매우높음"
+   ],
+   "source": "codebook: KIS_2024_배포용(제조업).xlsx sheet 코드북 row 문1_02_8 (Q1K2_8); questionnaire: 혁신조사 2024(제조업) 설문지.pdf 문1-2 ⑧",
+   "codebook_note": "item_text_ko is the full questionnaire wording; the codebook abbreviates it with the block prefix as: '시장환경 상황: 가격 인상이 고객의 손실을 초래함'"
+  },
+  {
+   "variable": "Q5_1",
+   "item_text_ko": "(제품혁신) 귀사의 기존 제품 대비 새롭거나 획기적으로 개선된 제품",
+   "question_stem_ko": "지난 3년간(2021~2023년) 귀사는 아래 상품혁신 유형에서, 귀사의 기존 상품(제품 또는 서비스) 대비 새롭거나 획기적으로 개선된 상품을 출시하였습니까? (1 예 / 0 아니오)",
+   "codebook_question": "문5_1",
+   "codebook_description": "신상품 출시여부: 귀사의 기존 제품 대비 새롭거나 획기적으로 개선된 제품",
+   "values": [
+    "1. 예",
+    "0. 아니오"
+   ],
+   "source": "codebook: KIS_2024_배포용(제조업).xlsx sheet 코드북 row 문5_1 (Q5_1); questionnaire: 혁신조사 2024(제조업) 설문지.pdf 문5 ①",
+   "codebook_note": "item_text_ko is the full questionnaire wording; the codebook abbreviates it with the block prefix as: '신상품 출시여부: 귀사의 기존 제품 대비 새롭거나 획기적으로 개선된 제품'"
+  },
+  {
+   "variable": "Q5_2",
+   "item_text_ko": "(서비스혁신) 귀사의 기존 서비스 대비 새롭거나 획기적으로 개선된 서비스",
+   "question_stem_ko": "지난 3년간(2021~2023년) 귀사는 아래 상품혁신 유형에서, 귀사의 기존 상품(제품 또는 서비스) 대비 새롭거나 획기적으로 개선된 상품을 출시하였습니까? (1 예 / 0 아니오)",
+   "codebook_question": "문5_2",
+   "codebook_description": "신상품 출시여부: 귀사의 기존 서비스 대비 새롭거나 획기적으로 개선된 서비스",
+   "values": [
+    "1. 예",
+    "0. 아니오"
+   ],
+   "source": "codebook: KIS_2024_배포용(제조업).xlsx sheet 코드북 row 문5_2 (Q5_2); questionnaire: 혁신조사 2024(제조업) 설문지.pdf 문5 ②",
+   "codebook_note": "item_text_ko is the full questionnaire wording; the codebook abbreviates it with the block prefix as: '신상품 출시여부: 귀사의 기존 서비스 대비 새롭거나 획기적으로 개선된 서비스'"
+  },
+  {
+   "variable": "Q9_1",
+   "item_text_ko": "상품 생산 및 개발 또는 서비스 제공 방법",
+   "question_stem_ko": "지난 3년간(2021~2023년) 귀사는 아래 비즈니스프로세스혁신 유형에서 귀사의 기존 절차ㆍ방법 대비 새롭거나 획기적으로 개선된 비즈니스프로세스를 적용하였습니까? (1 예 / 0 아니오)",
+   "codebook_question": "문9_1",
+   "codebook_description": "비즈니스프로세스 혁신 적용: 상품 생산 및 개발 또는 서비스 제공 방법",
+   "values": [
+    "1. 예",
+    "0. 아니오"
+   ],
+   "source": "codebook: KIS_2024_배포용(제조업).xlsx sheet 코드북 row 문9_1 (Q9_1); questionnaire: 혁신조사 2024(제조업) 설문지.pdf 문9 ①",
+   "codebook_note": "item_text_ko is the full questionnaire wording; the codebook abbreviates it with the block prefix as: '비즈니스프로세스 혁신 적용: 상품 생산 및 개발 또는 서비스 제공 방법'"
+  },
+  {
+   "variable": "Q9_2",
+   "item_text_ko": "물류 및 배송 또는 유통 방법",
+   "question_stem_ko": "지난 3년간(2021~2023년) 귀사는 아래 비즈니스프로세스혁신 유형에서 귀사의 기존 절차ㆍ방법 대비 새롭거나 획기적으로 개선된 비즈니스프로세스를 적용하였습니까? (1 예 / 0 아니오)",
+   "codebook_question": "문9_2",
+   "codebook_description": "비즈니스프로세스 혁신 적용: 물류 및 배송 또는 유통 방법",
+   "values": [
+    "1. 예",
+    "0. 아니오"
+   ],
+   "source": "codebook: KIS_2024_배포용(제조업).xlsx sheet 코드북 row 문9_2 (Q9_2); questionnaire: 혁신조사 2024(제조업) 설문지.pdf 문9 ②",
+   "codebook_note": "item_text_ko is the full questionnaire wording; the codebook abbreviates it with the block prefix as: '비즈니스프로세스 혁신 적용: 물류 및 배송 또는 유통 방법'"
+  },
+  {
+   "variable": "Q9_3",
+   "item_text_ko": "정보처리 또는 통신 방법",
+   "question_stem_ko": "지난 3년간(2021~2023년) 귀사는 아래 비즈니스프로세스혁신 유형에서 귀사의 기존 절차ㆍ방법 대비 새롭거나 획기적으로 개선된 비즈니스프로세스를 적용하였습니까? (1 예 / 0 아니오)",
+   "codebook_question": "문9_3",
+   "codebook_description": "비즈니스프로세스 혁신 적용: 정보처리 또는 통신 방법",
+   "values": [
+    "1. 예",
+    "0. 아니오"
+   ],
+   "source": "codebook: KIS_2024_배포용(제조업).xlsx sheet 코드북 row 문9_3 (Q9_3); questionnaire: 혁신조사 2024(제조업) 설문지.pdf 문9 ③",
+   "codebook_note": "item_text_ko is the full questionnaire wording; the codebook abbreviates it with the block prefix as: '비즈니스프로세스 혁신 적용: 정보처리 또는 통신 방법'"
+  },
+  {
+   "variable": "Q9_4",
+   "item_text_ko": "회계 또는 기타 행정 업무 방법",
+   "question_stem_ko": "지난 3년간(2021~2023년) 귀사는 아래 비즈니스프로세스혁신 유형에서 귀사의 기존 절차ㆍ방법 대비 새롭거나 획기적으로 개선된 비즈니스프로세스를 적용하였습니까? (1 예 / 0 아니오)",
+   "codebook_question": "문9_4",
+   "codebook_description": "비즈니스프로세스 혁신 적용: 회계 또는 기타 행정 업무 방법",
+   "values": [
+    "1. 예",
+    "0. 아니오"
+   ],
+   "source": "codebook: KIS_2024_배포용(제조업).xlsx sheet 코드북 row 문9_4 (Q9_4); questionnaire: 혁신조사 2024(제조업) 설문지.pdf 문9 ④",
+   "codebook_note": "item_text_ko is the full questionnaire wording; the codebook abbreviates it with the block prefix as: '비즈니스프로세스 혁신 적용: 회계 또는 기타 행정 업무 방법'"
+  },
+  {
+   "variable": "Q9_5",
+   "item_text_ko": "절차 또는 대외 관계 구축을 위한 비즈니스 관행",
+   "question_stem_ko": "지난 3년간(2021~2023년) 귀사는 아래 비즈니스프로세스혁신 유형에서 귀사의 기존 절차ㆍ방법 대비 새롭거나 획기적으로 개선된 비즈니스프로세스를 적용하였습니까? (1 예 / 0 아니오)",
+   "codebook_question": "문9_5",
+   "codebook_description": "비즈니스프로세스 혁신 적용: 절차 또는 대외 관계 구축을 위한 비즈니스 관행",
+   "values": [
+    "1. 예",
+    "0. 아니오"
+   ],
+   "source": "codebook: KIS_2024_배포용(제조업).xlsx sheet 코드북 row 문9_5 (Q9_5); questionnaire: 혁신조사 2024(제조업) 설문지.pdf 문9 ⑤",
+   "codebook_note": "item_text_ko is the full questionnaire wording; the codebook abbreviates it with the block prefix as: '비즈니스프로세스 혁신 적용: 절차 또는 대외 관계 구축을 위한 비즈니스 관행'"
+  },
+  {
+   "variable": "Q9_6",
+   "item_text_ko": "업무 분장 및 의사 결정 또는 인적 자원 관리의 구성 방법",
+   "question_stem_ko": "지난 3년간(2021~2023년) 귀사는 아래 비즈니스프로세스혁신 유형에서 귀사의 기존 절차ㆍ방법 대비 새롭거나 획기적으로 개선된 비즈니스프로세스를 적용하였습니까? (1 예 / 0 아니오)",
+   "codebook_question": "문9_6",
+   "codebook_description": "비즈니스프로세스 혁신 적용: 업무 분장 및 의사 결정 또는 인적 자원 관리의 구성 방법",
+   "values": [
+    "1. 예",
+    "0. 아니오"
+   ],
+   "source": "codebook: KIS_2024_배포용(제조업).xlsx sheet 코드북 row 문9_6 (Q9_6); questionnaire: 혁신조사 2024(제조업) 설문지.pdf 문9 ⑥",
+   "codebook_note": "item_text_ko is the full questionnaire wording; the codebook abbreviates it with the block prefix as: '비즈니스프로세스 혁신 적용: 업무 분장 및 의사 결정 또는 인적 자원 관리의 구성 방법'"
+  },
+  {
+   "variable": "Q9_7",
+   "item_text_ko": "판촉(프로모션), 포장(패키징), 가격, 상품 배치 또는 애프터서비스(A/S)를 위한 마케팅 방법",
+   "question_stem_ko": "지난 3년간(2021~2023년) 귀사는 아래 비즈니스프로세스혁신 유형에서 귀사의 기존 절차ㆍ방법 대비 새롭거나 획기적으로 개선된 비즈니스프로세스를 적용하였습니까? (1 예 / 0 아니오)",
+   "codebook_question": "문9_7",
+   "codebook_description": "비즈니스프로세스 혁신 적용: 판촉(프로모션), 포장(패키징), 가격, 상품 배치 또는 애프터서비스(A/S)를 위한 마케팅 방법",
+   "values": [
+    "1. 예",
+    "0. 아니오"
+   ],
+   "source": "codebook: KIS_2024_배포용(제조업).xlsx sheet 코드북 row 문9_7 (Q9_7); questionnaire: 혁신조사 2024(제조업) 설문지.pdf 문9 ⑦",
+   "codebook_note": "item_text_ko is the full questionnaire wording; the codebook abbreviates it with the block prefix as: '비즈니스프로세스 혁신 적용: 판촉(프로모션), 포장(패키징), 가격, 상품 배치 또는 애프터서비스(A/S)를 위한 마케팅 방법'"
+  },
+  {
+   "variable": "Q11_2",
+   "item_text_ko": "2023년 말 기준, 계속 진행 중이었던 혁신활동",
+   "question_stem_ko": "지난 3년간(2021~2023년) 귀사는 아래와 같은 혁신활동을 하였습니까? (1 예 / 0 아니오)",
+   "codebook_question": "문11_2",
+   "codebook_description": "혁신활동여부: 2023년 말 기준, 계속 진행 중이었던 혁신활동",
+   "values": [
+    "1. 예",
+    "0. 아니오"
+   ],
+   "source": "codebook: KIS_2024_배포용(제조업).xlsx sheet 코드북 row 문11_2 (Q11_2); questionnaire: 혁신조사 2024(제조업) 설문지.pdf 문11 ②",
+   "codebook_note": "item_text_ko is the full questionnaire wording; the codebook abbreviates it with the block prefix as: '혁신활동여부: 2023년 말 기준, 계속 진행 중이었던 혁신활동'"
+  },
+  {
+   "variable": "Q11_3",
+   "item_text_ko": "중도포기 또는 중단된 혁신활동",
+   "question_stem_ko": "지난 3년간(2021~2023년) 귀사는 아래와 같은 혁신활동을 하였습니까? (1 예 / 0 아니오)",
+   "codebook_question": "문11_3",
+   "codebook_description": "혁신활동여부: 중도포기 또는 중단된 혁신활동",
+   "values": [
+    "1. 예",
+    "0. 아니오"
+   ],
+   "source": "codebook: KIS_2024_배포용(제조업).xlsx sheet 코드북 row 문11_3 (Q11_3); questionnaire: 혁신조사 2024(제조업) 설문지.pdf 문11 ③",
+   "codebook_note": "item_text_ko is the full questionnaire wording; the codebook abbreviates it with the block prefix as: '혁신활동여부: 중도포기 또는 중단된 혁신활동'"
+  },
+  {
+   "variable": "Q11_4",
+   "item_text_ko": "귀사 내부에서 전체를 독자적으로 자체수행한 연구개발(R&D) 활동",
+   "question_stem_ko": "지난 3년간(2021~2023년) 귀사는 아래와 같은 혁신활동을 하였습니까? (1 예 / 0 아니오)",
+   "codebook_question": "문11_4",
+   "codebook_description": "혁신활동여부: 독자수행 R&D",
+   "values": [
+    "1. 예",
+    "0. 아니오"
+   ],
+   "source": "codebook: KIS_2024_배포용(제조업).xlsx sheet 코드북 row 문11_4 (Q11_4); questionnaire: 혁신조사 2024(제조업) 설문지.pdf 문11 ④",
+   "codebook_note": "item_text_ko is the full questionnaire wording; the codebook abbreviates it with the block prefix as: '혁신활동여부: 독자수행 R&D'"
+  },
+  {
+   "variable": "Q11_5",
+   "item_text_ko": "귀사와 타 기업 또는 타 기관이 계약을 통해 공동으로 협력하여 수행한 연구개발(R&D) 활동",
+   "question_stem_ko": "지난 3년간(2021~2023년) 귀사는 아래와 같은 혁신활동을 하였습니까? (1 예 / 0 아니오)",
+   "codebook_question": "문11_5",
+   "codebook_description": "혁신활동여부: 공동협력 R&D",
+   "values": [
+    "1. 예",
+    "0. 아니오"
+   ],
+   "source": "codebook: KIS_2024_배포용(제조업).xlsx sheet 코드북 row 문11_5 (Q11_5); questionnaire: 혁신조사 2024(제조업) 설문지.pdf 문11 ⑤",
+   "codebook_note": "item_text_ko is the full questionnaire wording; the codebook abbreviates it with the block prefix as: '혁신활동여부: 공동협력 R&D'"
+  },
+  {
+   "variable": "Q20_1",
+   "item_text_ko": "조세지원: 연구･인력개발 및 산업기술 관련 세액공제 또는 감면",
+   "question_stem_ko": "지난 3년간(2021~2023년) 귀사는 아래의 정부지원제도를 활용한 적이 있었습니까? 활용한 적이 있었다면, 각 지원제도가 귀사의 혁신활동에 얼마나 중요하게 도움이 되었는지 중요도를 평가하여 주십시오. (0 활용 안함, 1 매우낮음 ~ 5 매우높음)",
+   "codebook_question": "문20_1",
+   "codebook_description": "정부지원제도 중요도: 조세지원",
+   "values": [
+    "0. 활용안함",
+    "1. 매우낮음",
+    "2. 낮음",
+    "3. 보통",
+    "4. 높음",
+    "5. 매우높음"
+   ],
+   "source": "codebook: KIS_2024_배포용(제조업).xlsx sheet 코드북 row 문20_1 (Q20_1); questionnaire: 혁신조사 2024(제조업) 설문지.pdf 문20 ①",
+   "codebook_note": "item_text_ko is the full questionnaire wording; the codebook abbreviates it with the block prefix as: '정부지원제도 중요도: 조세지원'"
+  },
+  {
+   "variable": "Q20_2",
+   "item_text_ko": "자금지원: 보조금 지원, 국가연구개발사업 참여 등",
+   "question_stem_ko": "지난 3년간(2021~2023년) 귀사는 아래의 정부지원제도를 활용한 적이 있었습니까? 활용한 적이 있었다면, 각 지원제도가 귀사의 혁신활동에 얼마나 중요하게 도움이 되었는지 중요도를 평가하여 주십시오. (0 활용 안함, 1 매우낮음 ~ 5 매우높음)",
+   "codebook_question": "문20_2",
+   "codebook_description": "정부지원제도 중요도: 자금지원",
+   "values": [
+    "0. 활용안함",
+    "1. 매우낮음",
+    "2. 낮음",
+    "3. 보통",
+    "4. 높음",
+    "5. 매우높음"
+   ],
+   "source": "codebook: KIS_2024_배포용(제조업).xlsx sheet 코드북 row 문20_2 (Q20_2); questionnaire: 혁신조사 2024(제조업) 설문지.pdf 문20 ②",
+   "codebook_note": "item_text_ko is the full questionnaire wording; the codebook abbreviates it with the block prefix as: '정부지원제도 중요도: 자금지원'"
+  },
+  {
+   "variable": "Q20_3",
+   "item_text_ko": "금융지원: 투･융자, 보증, 기술금융 지원, 보증 연계 기술평가, 연구개발 보증 등",
+   "question_stem_ko": "지난 3년간(2021~2023년) 귀사는 아래의 정부지원제도를 활용한 적이 있었습니까? 활용한 적이 있었다면, 각 지원제도가 귀사의 혁신활동에 얼마나 중요하게 도움이 되었는지 중요도를 평가하여 주십시오. (0 활용 안함, 1 매우낮음 ~ 5 매우높음)",
+   "codebook_question": "문20_3",
+   "codebook_description": "정부지원제도 중요도: 금융지원",
+   "values": [
+    "0. 활용안함",
+    "1. 매우낮음",
+    "2. 낮음",
+    "3. 보통",
+    "4. 높음",
+    "5. 매우높음"
+   ],
+   "source": "codebook: KIS_2024_배포용(제조업).xlsx sheet 코드북 row 문20_3 (Q20_3); questionnaire: 혁신조사 2024(제조업) 설문지.pdf 문20 ③",
+   "codebook_note": "item_text_ko is the full questionnaire wording; the codebook abbreviates it with the block prefix as: '정부지원제도 중요도: 금융지원'"
+  },
+  {
+   "variable": "Q20_4",
+   "item_text_ko": "인력지원: 인력지원, 채용지원, 고용추천, 파견, 인력양성, 초빙, 기술인력 지원센터 등",
+   "question_stem_ko": "지난 3년간(2021~2023년) 귀사는 아래의 정부지원제도를 활용한 적이 있었습니까? 활용한 적이 있었다면, 각 지원제도가 귀사의 혁신활동에 얼마나 중요하게 도움이 되었는지 중요도를 평가하여 주십시오. (0 활용 안함, 1 매우낮음 ~ 5 매우높음)",
+   "codebook_question": "문20_4",
+   "codebook_description": "정부지원제도 중요도: 인력지원",
+   "values": [
+    "0. 활용안함",
+    "1. 매우낮음",
+    "2. 낮음",
+    "3. 보통",
+    "4. 높음",
+    "5. 매우높음"
+   ],
+   "source": "codebook: KIS_2024_배포용(제조업).xlsx sheet 코드북 row 문20_4 (Q20_4); questionnaire: 혁신조사 2024(제조업) 설문지.pdf 문20 ④",
+   "codebook_note": "item_text_ko is the full questionnaire wording; the codebook abbreviates it with the block prefix as: '정부지원제도 중요도: 인력지원'"
+  },
+  {
+   "variable": "Q20_5",
+   "item_text_ko": "기술지원: 기술개발, 기술사업화/이전, 특허 전략, 인프라 구축/활용 등",
+   "question_stem_ko": "지난 3년간(2021~2023년) 귀사는 아래의 정부지원제도를 활용한 적이 있었습니까? 활용한 적이 있었다면, 각 지원제도가 귀사의 혁신활동에 얼마나 중요하게 도움이 되었는지 중요도를 평가하여 주십시오. (0 활용 안함, 1 매우낮음 ~ 5 매우높음)",
+   "codebook_question": "문20_5",
+   "codebook_description": "정부지원제도 중요도: 기술지원",
+   "values": [
+    "0. 활용안함",
+    "1. 매우낮음",
+    "2. 낮음",
+    "3. 보통",
+    "4. 높음",
+    "5. 매우높음"
+   ],
+   "source": "codebook: KIS_2024_배포용(제조업).xlsx sheet 코드북 row 문20_5 (Q20_5); questionnaire: 혁신조사 2024(제조업) 설문지.pdf 문20 ⑤",
+   "codebook_note": "item_text_ko is the full questionnaire wording; the codebook abbreviates it with the block prefix as: '정부지원제도 중요도: 기술지원'"
+  },
+  {
+   "variable": "Q20_6",
+   "item_text_ko": "인증지원: 기업인증, 기술/성능인증, 시상 등",
+   "question_stem_ko": "지난 3년간(2021~2023년) 귀사는 아래의 정부지원제도를 활용한 적이 있었습니까? 활용한 적이 있었다면, 각 지원제도가 귀사의 혁신활동에 얼마나 중요하게 도움이 되었는지 중요도를 평가하여 주십시오. (0 활용 안함, 1 매우낮음 ~ 5 매우높음)",
+   "codebook_question": "문20_6",
+   "codebook_description": "정부지원제도 중요도: 인증지원",
+   "values": [
+    "0. 활용안함",
+    "1. 매우낮음",
+    "2. 낮음",
+    "3. 보통",
+    "4. 높음",
+    "5. 매우높음"
+   ],
+   "source": "codebook: KIS_2024_배포용(제조업).xlsx sheet 코드북 row 문20_6 (Q20_6); questionnaire: 혁신조사 2024(제조업) 설문지.pdf 문20 ⑥",
+   "codebook_note": "item_text_ko is the full questionnaire wording; the codebook abbreviates it with the block prefix as: '정부지원제도 중요도: 인증지원'"
+  },
+  {
+   "variable": "Q20_7",
+   "item_text_ko": "구매지원: 공공구매, 우선구매 추천, 우수상품 지정 등",
+   "question_stem_ko": "지난 3년간(2021~2023년) 귀사는 아래의 정부지원제도를 활용한 적이 있었습니까? 활용한 적이 있었다면, 각 지원제도가 귀사의 혁신활동에 얼마나 중요하게 도움이 되었는지 중요도를 평가하여 주십시오. (0 활용 안함, 1 매우낮음 ~ 5 매우높음)",
+   "codebook_question": "문20_7",
+   "codebook_description": "정부지원제도 중요도: 구매지원",
+   "values": [
+    "0. 활용안함",
+    "1. 매우낮음",
+    "2. 낮음",
+    "3. 보통",
+    "4. 높음",
+    "5. 매우높음"
+   ],
+   "source": "codebook: KIS_2024_배포용(제조업).xlsx sheet 코드북 row 문20_7 (Q20_7); questionnaire: 혁신조사 2024(제조업) 설문지.pdf 문20 ⑦",
+   "codebook_note": "item_text_ko is the full questionnaire wording; the codebook abbreviates it with the block prefix as: '정부지원제도 중요도: 구매지원'"
+  },
+  {
+   "variable": "Q21_1",
+   "item_text_ko": "독점 규제에 의한 경쟁 제한",
+   "question_stem_ko": "아래는 기업 혁신활동에 영향을 줄 수 있는 규제를 유형별로 제시한 것입니다. 지난 3년간(2021~2023년) 아래의 규제가 귀사의 혁신활동을 촉진하였습니까, 아니면 저해하였습니까? 그 영향의 방향과 수준을 평가하여 주십시오. (0 해당없음, 1 매우저해, 2 다소저해, 3 영향없음, 4 다소촉진, 5 매우촉진)",
+   "codebook_question": "문21_1",
+   "codebook_description": "정부 규제별 혁신 영향 정도: 독점 규제에 의한 경쟁 제한",
+   "values": [
+    "0. 해당없음",
+    "1. 매우저해",
+    "2. 다소저해",
+    "3. 영향없음",
+    "4. 다소촉진",
+    "5. 매우촉진"
+   ],
+   "source": "codebook: KIS_2024_배포용(제조업).xlsx sheet 코드북 row 문21_1 (Q21_1); questionnaire: 혁신조사 2024(제조업) 설문지.pdf 문21 ①",
+   "codebook_note": "item_text_ko is the full questionnaire wording; the codebook abbreviates it with the block prefix as: '정부 규제별 혁신 영향 정도: 독점 규제에 의한 경쟁 제한'"
+  },
+  {
+   "variable": "Q21_2",
+   "item_text_ko": "가격 제한",
+   "question_stem_ko": "아래는 기업 혁신활동에 영향을 줄 수 있는 규제를 유형별로 제시한 것입니다. 지난 3년간(2021~2023년) 아래의 규제가 귀사의 혁신활동을 촉진하였습니까, 아니면 저해하였습니까? 그 영향의 방향과 수준을 평가하여 주십시오. (0 해당없음, 1 매우저해, 2 다소저해, 3 영향없음, 4 다소촉진, 5 매우촉진)",
+   "codebook_question": "문21_2",
+   "codebook_description": "정부 규제별 혁신 영향 정도: 가격 제한",
+   "values": [
+    "0. 해당없음",
+    "1. 매우저해",
+    "2. 다소저해",
+    "3. 영향없음",
+    "4. 다소촉진",
+    "5. 매우촉진"
+   ],
+   "source": "codebook: KIS_2024_배포용(제조업).xlsx sheet 코드북 row 문21_2 (Q21_2); questionnaire: 혁신조사 2024(제조업) 설문지.pdf 문21 ②",
+   "codebook_note": "item_text_ko is the full questionnaire wording; the codebook abbreviates it with the block prefix as: '정부 규제별 혁신 영향 정도: 가격 제한'"
+  },
+  {
+   "variable": "Q21_3",
+   "item_text_ko": "공공재화/서비스 민간 진입 규제",
+   "question_stem_ko": "아래는 기업 혁신활동에 영향을 줄 수 있는 규제를 유형별로 제시한 것입니다. 지난 3년간(2021~2023년) 아래의 규제가 귀사의 혁신활동을 촉진하였습니까, 아니면 저해하였습니까? 그 영향의 방향과 수준을 평가하여 주십시오. (0 해당없음, 1 매우저해, 2 다소저해, 3 영향없음, 4 다소촉진, 5 매우촉진)",
+   "codebook_question": "문21_3",
+   "codebook_description": "정부 규제별 혁신 영향 정도: 공공재화/서비스 민간 진입 규제",
+   "values": [
+    "0. 해당없음",
+    "1. 매우저해",
+    "2. 다소저해",
+    "3. 영향없음",
+    "4. 다소촉진",
+    "5. 매우촉진"
+   ],
+   "source": "codebook: KIS_2024_배포용(제조업).xlsx sheet 코드북 row 문21_3 (Q21_3); questionnaire: 혁신조사 2024(제조업) 설문지.pdf 문21 ③",
+   "codebook_note": "item_text_ko is the full questionnaire wording; the codebook abbreviates it with the block prefix as: '정부 규제별 혁신 영향 정도: 공공재화/서비스 민간 진입 규제'"
+  },
+  {
+   "variable": "Q21_4",
+   "item_text_ko": "중소기업 적합업종 규제",
+   "question_stem_ko": "아래는 기업 혁신활동에 영향을 줄 수 있는 규제를 유형별로 제시한 것입니다. 지난 3년간(2021~2023년) 아래의 규제가 귀사의 혁신활동을 촉진하였습니까, 아니면 저해하였습니까? 그 영향의 방향과 수준을 평가하여 주십시오. (0 해당없음, 1 매우저해, 2 다소저해, 3 영향없음, 4 다소촉진, 5 매우촉진)",
+   "codebook_question": "문21_4",
+   "codebook_description": "정부 규제별 혁신 영향 정도: 중소기업 적합업종 규제",
+   "values": [
+    "0. 해당없음",
+    "1. 매우저해",
+    "2. 다소저해",
+    "3. 영향없음",
+    "4. 다소촉진",
+    "5. 매우촉진"
+   ],
+   "source": "codebook: KIS_2024_배포용(제조업).xlsx sheet 코드북 row 문21_4 (Q21_4); questionnaire: 혁신조사 2024(제조업) 설문지.pdf 문21 ④",
+   "codebook_note": "item_text_ko is the full questionnaire wording; the codebook abbreviates it with the block prefix as: '정부 규제별 혁신 영향 정도: 중소기업 적합업종 규제'"
+  },
+  {
+   "variable": "Q21_5",
+   "item_text_ko": "금융 시장 규제와 은산분리",
+   "question_stem_ko": "아래는 기업 혁신활동에 영향을 줄 수 있는 규제를 유형별로 제시한 것입니다. 지난 3년간(2021~2023년) 아래의 규제가 귀사의 혁신활동을 촉진하였습니까, 아니면 저해하였습니까? 그 영향의 방향과 수준을 평가하여 주십시오. (0 해당없음, 1 매우저해, 2 다소저해, 3 영향없음, 4 다소촉진, 5 매우촉진)",
+   "codebook_question": "문21_5",
+   "codebook_description": "정부 규제별 혁신 영향 정도: 금융 시장 규제와 은산분리",
+   "values": [
+    "0. 해당없음",
+    "1. 매우저해",
+    "2. 다소저해",
+    "3. 영향없음",
+    "4. 다소촉진",
+    "5. 매우촉진"
+   ],
+   "source": "codebook: KIS_2024_배포용(제조업).xlsx sheet 코드북 row 문21_5 (Q21_5); questionnaire: 혁신조사 2024(제조업) 설문지.pdf 문21 ⑤",
+   "codebook_note": "item_text_ko is the full questionnaire wording; the codebook abbreviates it with the block prefix as: '정부 규제별 혁신 영향 정도: 금융 시장 규제와 은산분리'"
+  },
+  {
+   "variable": "Q21_6",
+   "item_text_ko": "환경상의 규제",
+   "question_stem_ko": "아래는 기업 혁신활동에 영향을 줄 수 있는 규제를 유형별로 제시한 것입니다. 지난 3년간(2021~2023년) 아래의 규제가 귀사의 혁신활동을 촉진하였습니까, 아니면 저해하였습니까? 그 영향의 방향과 수준을 평가하여 주십시오. (0 해당없음, 1 매우저해, 2 다소저해, 3 영향없음, 4 다소촉진, 5 매우촉진)",
+   "codebook_question": "문21_6",
+   "codebook_description": "정부 규제별 혁신 영향 정도: 환경상의 규제",
+   "values": [
+    "0. 해당없음",
+    "1. 매우저해",
+    "2. 다소저해",
+    "3. 영향없음",
+    "4. 다소촉진",
+    "5. 매우촉진"
+   ],
+   "source": "codebook: KIS_2024_배포용(제조업).xlsx sheet 코드북 row 문21_6 (Q21_6); questionnaire: 혁신조사 2024(제조업) 설문지.pdf 문21 ⑥",
+   "codebook_note": "item_text_ko is the full questionnaire wording; the codebook abbreviates it with the block prefix as: '정부 규제별 혁신 영향 정도: 환경상의 규제'"
+  },
+  {
+   "variable": "Q21_7",
+   "item_text_ko": "산업안전 및 보건 규제",
+   "question_stem_ko": "아래는 기업 혁신활동에 영향을 줄 수 있는 규제를 유형별로 제시한 것입니다. 지난 3년간(2021~2023년) 아래의 규제가 귀사의 혁신활동을 촉진하였습니까, 아니면 저해하였습니까? 그 영향의 방향과 수준을 평가하여 주십시오. (0 해당없음, 1 매우저해, 2 다소저해, 3 영향없음, 4 다소촉진, 5 매우촉진)",
+   "codebook_question": "문21_7",
+   "codebook_description": "정부 규제별 혁신 영향 정도: 산업안전 및 보건 규제",
+   "values": [
+    "0. 해당없음",
+    "1. 매우저해",
+    "2. 다소저해",
+    "3. 영향없음",
+    "4. 다소촉진",
+    "5. 매우촉진"
+   ],
+   "source": "codebook: KIS_2024_배포용(제조업).xlsx sheet 코드북 row 문21_7 (Q21_7); questionnaire: 혁신조사 2024(제조업) 설문지.pdf 문21 ⑦",
+   "codebook_note": "item_text_ko is the full questionnaire wording; the codebook abbreviates it with the block prefix as: '정부 규제별 혁신 영향 정도: 산업안전 및 보건 규제'"
+  },
+  {
+   "variable": "Q21_8",
+   "item_text_ko": "소비자안전 및 위생 규제",
+   "question_stem_ko": "아래는 기업 혁신활동에 영향을 줄 수 있는 규제를 유형별로 제시한 것입니다. 지난 3년간(2021~2023년) 아래의 규제가 귀사의 혁신활동을 촉진하였습니까, 아니면 저해하였습니까? 그 영향의 방향과 수준을 평가하여 주십시오. (0 해당없음, 1 매우저해, 2 다소저해, 3 영향없음, 4 다소촉진, 5 매우촉진)",
+   "codebook_question": "문21_8",
+   "codebook_description": "정부 규제별 혁신 영향 정도: 소비자안전 및 위생 규제",
+   "values": [
+    "0. 해당없음",
+    "1. 매우저해",
+    "2. 다소저해",
+    "3. 영향없음",
+    "4. 다소촉진",
+    "5. 매우촉진"
+   ],
+   "source": "codebook: KIS_2024_배포용(제조업).xlsx sheet 코드북 row 문21_8 (Q21_8); questionnaire: 혁신조사 2024(제조업) 설문지.pdf 문21 ⑧",
+   "codebook_note": "item_text_ko is the full questionnaire wording; the codebook abbreviates it with the block prefix as: '정부 규제별 혁신 영향 정도: 소비자안전 및 위생 규제'"
+  },
+  {
+   "variable": "Q21_9",
+   "item_text_ko": "근로(고용/노동) 기준과 규제",
+   "question_stem_ko": "아래는 기업 혁신활동에 영향을 줄 수 있는 규제를 유형별로 제시한 것입니다. 지난 3년간(2021~2023년) 아래의 규제가 귀사의 혁신활동을 촉진하였습니까, 아니면 저해하였습니까? 그 영향의 방향과 수준을 평가하여 주십시오. (0 해당없음, 1 매우저해, 2 다소저해, 3 영향없음, 4 다소촉진, 5 매우촉진)",
+   "codebook_question": "문21_9",
+   "codebook_description": "정부 규제별 혁신 영향 정도: 근로(고용/노동) 기준과 규제",
+   "values": [
+    "0. 해당없음",
+    "1. 매우저해",
+    "2. 다소저해",
+    "3. 영향없음",
+    "4. 다소촉진",
+    "5. 매우촉진"
+   ],
+   "source": "codebook: KIS_2024_배포용(제조업).xlsx sheet 코드북 row 문21_9 (Q21_9); questionnaire: 혁신조사 2024(제조업) 설문지.pdf 문21 ⑨",
+   "codebook_note": "item_text_ko is the full questionnaire wording; the codebook abbreviates it with the block prefix as: '정부 규제별 혁신 영향 정도: 근로(고용/노동) 기준과 규제'"
+  },
+  {
+   "variable": "Q21_10",
+   "item_text_ko": "창업 조건 관련 규정",
+   "question_stem_ko": "아래는 기업 혁신활동에 영향을 줄 수 있는 규제를 유형별로 제시한 것입니다. 지난 3년간(2021~2023년) 아래의 규제가 귀사의 혁신활동을 촉진하였습니까, 아니면 저해하였습니까? 그 영향의 방향과 수준을 평가하여 주십시오. (0 해당없음, 1 매우저해, 2 다소저해, 3 영향없음, 4 다소촉진, 5 매우촉진)",
+   "codebook_question": "문21_10",
+   "codebook_description": "정부 규제별 혁신 영향 정도: 창업 조건 관련 규정",
+   "values": [
+    "0. 해당없음",
+    "1. 매우저해",
+    "2. 다소저해",
+    "3. 영향없음",
+    "4. 다소촉진",
+    "5. 매우촉진"
+   ],
+   "source": "codebook: KIS_2024_배포용(제조업).xlsx sheet 코드북 row 문21_10 (Q21_10); questionnaire: 혁신조사 2024(제조업) 설문지.pdf 문21 ⑩",
+   "codebook_note": "item_text_ko is the full questionnaire wording; the codebook abbreviates it with the block prefix as: '정부 규제별 혁신 영향 정도: 창업 조건 관련 규정'"
+  },
+  {
+   "variable": "Q21_11",
+   "item_text_ko": "특허, 상표권 등 지적재산(IP) 보호",
+   "question_stem_ko": "아래는 기업 혁신활동에 영향을 줄 수 있는 규제를 유형별로 제시한 것입니다. 지난 3년간(2021~2023년) 아래의 규제가 귀사의 혁신활동을 촉진하였습니까, 아니면 저해하였습니까? 그 영향의 방향과 수준을 평가하여 주십시오. (0 해당없음, 1 매우저해, 2 다소저해, 3 영향없음, 4 다소촉진, 5 매우촉진)",
+   "codebook_question": "문21_11",
+   "codebook_description": "정부 규제별 혁신 영향 정도: 특허, 상표권 등 지적재산(IP) 보호",
+   "values": [
+    "0. 해당없음",
+    "1. 매우저해",
+    "2. 다소저해",
+    "3. 영향없음",
+    "4. 다소촉진",
+    "5. 매우촉진"
+   ],
+   "source": "codebook: KIS_2024_배포용(제조업).xlsx sheet 코드북 row 문21_11 (Q21_11); questionnaire: 혁신조사 2024(제조업) 설문지.pdf 문21 ⑪",
+   "codebook_note": "item_text_ko is the full questionnaire wording; the codebook abbreviates it with the block prefix as: '정부 규제별 혁신 영향 정도: 특허, 상표권 등 지적재산(IP) 보호'"
+  },
+  {
+   "variable": "Q22_1",
+   "item_text_ko": "기후변화와 관련된 정부 정책 또는 대책",
+   "question_stem_ko": "지난 3년간(2021~2023년) 아래 기후변화와 관련된 요소들이 귀사의 기업 활동에 영향을 미쳤습니까? 영향을 미친 경우, 각 요소가 얼마나 중요하게 영향을 미쳤는지 중요도를 평가해 주십시오. (0 영향받지 않음, 1 매우낮음 ~ 5 매우높음)",
+   "codebook_question": "문22_1",
+   "codebook_description": "기후변화 관련 요소: 기후변화와 관련된 정부 정책 또는 대책",
+   "values": [
+    "0. 영향받지않음",
+    "1. 매우낮음",
+    "2. 낮음",
+    "3. 보통",
+    "4. 높음",
+    "5. 매우높음"
+   ],
+   "source": "codebook: KIS_2024_배포용(제조업).xlsx sheet 코드북 row 문22_1 (Q22_1); questionnaire: 혁신조사 2024(제조업) 설문지.pdf 문22 ①",
+   "codebook_note": "item_text_ko is the full questionnaire wording; the codebook abbreviates it with the block prefix as: '기후변화 관련 요소: 기후변화와 관련된 정부 정책 또는 대책'"
+  },
+  {
+   "variable": "Q22_2",
+   "item_text_ko": "기후변화 완화 또는 적응에 도움이 되는 상품(예: 저탄소 상품)에 대한 고객 수요 증가",
+   "question_stem_ko": "지난 3년간(2021~2023년) 아래 기후변화와 관련된 요소들이 귀사의 기업 활동에 영향을 미쳤습니까? 영향을 미친 경우, 각 요소가 얼마나 중요하게 영향을 미쳤는지 중요도를 평가해 주십시오. (0 영향받지 않음, 1 매우낮음 ~ 5 매우높음)",
+   "codebook_question": "문22_2",
+   "codebook_description": "기후변화 관련 요소: 기후변화 완화 또는 적응에 도움이 되는 상품에 대한 고객 수요 증가",
+   "values": [
+    "0. 영향받지않음",
+    "1. 매우낮음",
+    "2. 낮음",
+    "3. 보통",
+    "4. 높음",
+    "5. 매우높음"
+   ],
+   "source": "codebook: KIS_2024_배포용(제조업).xlsx sheet 코드북 row 문22_2 (Q22_2); questionnaire: 혁신조사 2024(제조업) 설문지.pdf 문22 ②",
+   "codebook_note": "item_text_ko is the full questionnaire wording; the codebook abbreviates it with the block prefix as: '기후변화 관련 요소: 기후변화 완화 또는 적응에 도움이 되는 상품에 대한 고객 수요 증가'"
+  },
+  {
+   "variable": "Q22_3",
+   "item_text_ko": "기후변화에 따른 비용 또는 투입 요소 가격 증가 (예: 보험료 인상, 물 가격 인상, 공정 또는 시설/시설의 개선/개조)",
+   "question_stem_ko": "지난 3년간(2021~2023년) 아래 기후변화와 관련된 요소들이 귀사의 기업 활동에 영향을 미쳤습니까? 영향을 미친 경우, 각 요소가 얼마나 중요하게 영향을 미쳤는지 중요도를 평가해 주십시오. (0 영향받지 않음, 1 매우낮음 ~ 5 매우높음)",
+   "codebook_question": "문22_3",
+   "codebook_description": "기후변화 관련 요소: 기후변화에 따른 비용 또는 투입 요소 가격 증가",
+   "values": [
+    "0. 영향받지않음",
+    "1. 매우낮음",
+    "2. 낮음",
+    "3. 보통",
+    "4. 높음",
+    "5. 매우높음"
+   ],
+   "source": "codebook: KIS_2024_배포용(제조업).xlsx sheet 코드북 row 문22_3 (Q22_3); questionnaire: 혁신조사 2024(제조업) 설문지.pdf 문22 ③",
+   "codebook_note": "item_text_ko is the full questionnaire wording; the codebook abbreviates it with the block prefix as: '기후변화 관련 요소: 기후변화에 따른 비용 또는 투입 요소 가격 증가'"
+  },
+  {
+   "variable": "Q22_4",
+   "item_text_ko": "기상이변의 영향 (예: 기상재해/교란)",
+   "question_stem_ko": "지난 3년간(2021~2023년) 아래 기후변화와 관련된 요소들이 귀사의 기업 활동에 영향을 미쳤습니까? 영향을 미친 경우, 각 요소가 얼마나 중요하게 영향을 미쳤는지 중요도를 평가해 주십시오. (0 영향받지 않음, 1 매우낮음 ~ 5 매우높음)",
+   "codebook_question": "문22_4",
+   "codebook_description": "기후변화 관련 요소: 기상이변의 영향",
+   "values": [
+    "0. 영향받지않음",
+    "1. 매우낮음",
+    "2. 낮음",
+    "3. 보통",
+    "4. 높음",
+    "5. 매우높음"
+   ],
+   "source": "codebook: KIS_2024_배포용(제조업).xlsx sheet 코드북 row 문22_4 (Q22_4); questionnaire: 혁신조사 2024(제조업) 설문지.pdf 문22 ④",
+   "codebook_note": "item_text_ko is the full questionnaire wording; the codebook abbreviates it with the block prefix as: '기후변화 관련 요소: 기상이변의 영향'"
+  },
+  {
+   "variable": "업종",
+   "item_text_ko": "BR기업체_산업분류코드(중)",
    "codebook_question": "리스트 정보",
-   "codebook_description": "BR기업체_산업분류코드(중)",
-   "codebook_values": [
+   "values": [
     "10. 식료품 제조업",
     "11. 음료 제조업",
     "13. 섬유제품 제조업; 의복제외",
@@ -41,37 +849,45 @@
     "32. 가구 제조업",
     "33. 기타 제품 제조업",
     "34. 산업용 기계 및 장비 수리업"
-   ]
+   ],
+   "source": "codebook: KIS_2024_배포용(제조업).xlsx sheet 코드북 (리스트 정보; register/list variable, not a questionnaire item)"
   },
-  "종사자규모": {
+  {
+   "variable": "종사자규모",
+   "item_text_ko": "종사자규모코드(2023년 응답)",
    "codebook_question": "응답값 리코드",
-   "codebook_description": "종사자규모코드(2023년 응답)",
-   "codebook_values": [
+   "values": [
     "1. 10~49인",
     "2. 50~99인",
     "3. 100~299인",
     "4. 300~499인",
     "5. 500인 이상"
-   ]
+   ],
+   "source": "codebook: KIS_2024_배포용(제조업).xlsx sheet 코드북 (응답값 리코드; register/list variable, not a questionnaire item)"
   },
-  "설립연도": {
+  {
+   "variable": "설립연도",
+   "item_text_ko": "설립연도",
    "codebook_question": "SQ2",
-   "codebook_description": "설립연도",
-   "codebook_values": []
+   "values": [],
+   "source": "codebook: KIS_2024_배포용(제조업).xlsx sheet 코드북 (SQ2; register/list variable, not a questionnaire item)"
   },
-  "법정유형": {
+  {
+   "variable": "법정유형",
+   "item_text_ko": "기업구분코드(SBR 기준)",
    "codebook_question": "리스트 정보",
-   "codebook_description": "기업구분코드(SBR 기준)",
-   "codebook_values": [
+   "values": [
     "1. 대기업",
     "2. 중기업",
     "3. 소기업"
-   ]
+   ],
+   "source": "codebook: KIS_2024_배포용(제조업).xlsx sheet 코드북 (리스트 정보; register/list variable, not a questionnaire item)"
   },
-  "지역": {
+  {
+   "variable": "지역",
+   "item_text_ko": "지역(SBR 기준)",
    "codebook_question": "리스트 정보",
-   "codebook_description": "지역(SBR 기준)",
-   "codebook_values": [
+   "values": [
     "1.서울",
     "2.부산",
     "3.대구",
@@ -89,711 +905,10 @@
     "15.경북",
     "16.경남",
     "17.제주"
-   ]
+   ],
+   "source": "codebook: KIS_2024_배포용(제조업).xlsx sheet 코드북 (리스트 정보; register/list variable, not a questionnaire item)"
   }
- },
- "survey_items": {
-  "Q1K1_1": {
-   "codebook_question": "문1_01_1",
-   "codebook_description": "전략별 활용: 귀사의 기존 상품 개선에 초점을 둔 전략",
-   "codebook_values": [
-    "0. 활용안함 (해당없음)",
-    "1. 매우낮음",
-    "2. 낮음",
-    "3. 보통",
-    "4. 높음",
-    "5. 매우높음"
-   ],
-   "questionnaire_item": "문1-1 ①",
-   "questionnaire_text": "귀사의 기존 상품(제품 또는 서비스)의 개선에 초점을 둔 전략",
-   "questionnaire_stem": "지난 3년간(2021~2023년) 귀사는 아래의 전략들을 활용하였습니까? 각 전략이 귀사의 경제적 성과에 얼마나 중요하게 영향을 미쳤는지 중요도를 평가해 주십시오. (0 활용안함(해당없음), 1 매우낮음 ~ 5 매우높음)"
-  },
-  "Q1K1_2": {
-   "codebook_question": "문1_01_2",
-   "codebook_description": "전략별 활용: 완전히 새로운 상품의 출시에 초점을 둔 전략",
-   "codebook_values": [
-    "0. 활용안함 (해당없음)",
-    "1. 매우낮음",
-    "2. 낮음",
-    "3. 보통",
-    "4. 높음",
-    "5. 매우높음"
-   ],
-   "questionnaire_item": "문1-1 ②",
-   "questionnaire_text": "완전히 새로운 상품의 출시에 초점을 둔 전략",
-   "questionnaire_stem": "지난 3년간(2021~2023년) 귀사는 아래의 전략들을 활용하였습니까? 각 전략이 귀사의 경제적 성과에 얼마나 중요하게 영향을 미쳤는지 중요도를 평가해 주십시오. (0 활용안함(해당없음), 1 매우낮음 ~ 5 매우높음)"
-  },
-  "Q1K1_3": {
-   "codebook_question": "문1_01_3",
-   "codebook_description": "전략별 활용: 상품의 가격을 낮추기 위한 전략(가격경쟁력)",
-   "codebook_values": [
-    "0. 활용안함 (해당없음)",
-    "1. 매우낮음",
-    "2. 낮음",
-    "3. 보통",
-    "4. 높음",
-    "5. 매우높음"
-   ],
-   "questionnaire_item": "문1-1 ③",
-   "questionnaire_text": "상품의 가격을 낮추기 위한 전략(가격경쟁력)",
-   "questionnaire_stem": "지난 3년간(2021~2023년) 귀사는 아래의 전략들을 활용하였습니까? 각 전략이 귀사의 경제적 성과에 얼마나 중요하게 영향을 미쳤는지 중요도를 평가해 주십시오. (0 활용안함(해당없음), 1 매우낮음 ~ 5 매우높음)"
-  },
-  "Q1K1_4": {
-   "codebook_question": "문1_01_4",
-   "codebook_description": "전략별 활용: 상품의 품질을 높이기 위한 전략(품질경쟁력)",
-   "codebook_values": [
-    "0. 활용안함 (해당없음)",
-    "1. 매우낮음",
-    "2. 낮음",
-    "3. 보통",
-    "4. 높음",
-    "5. 매우높음"
-   ],
-   "questionnaire_item": "문1-1 ④",
-   "questionnaire_text": "상품의 품질을 높이기 위한 전략(품질경쟁력)",
-   "questionnaire_stem": "지난 3년간(2021~2023년) 귀사는 아래의 전략들을 활용하였습니까? 각 전략이 귀사의 경제적 성과에 얼마나 중요하게 영향을 미쳤는지 중요도를 평가해 주십시오. (0 활용안함(해당없음), 1 매우낮음 ~ 5 매우높음)"
-  },
-  "Q1K1_5": {
-   "codebook_question": "문1_01_5",
-   "codebook_description": "전략별 활용: 상품의 종류를 다양화하는 전략",
-   "codebook_values": [
-    "0. 활용안함 (해당없음)",
-    "1. 매우낮음",
-    "2. 낮음",
-    "3. 보통",
-    "4. 높음",
-    "5. 매우높음"
-   ],
-   "questionnaire_item": "문1-1 ⑤",
-   "questionnaire_text": "상품의 종류를 다양화하는 전략",
-   "questionnaire_stem": "지난 3년간(2021~2023년) 귀사는 아래의 전략들을 활용하였습니까? 각 전략이 귀사의 경제적 성과에 얼마나 중요하게 영향을 미쳤는지 중요도를 평가해 주십시오. (0 활용안함(해당없음), 1 매우낮음 ~ 5 매우높음)"
-  },
-  "Q1K1_7": {
-   "codebook_question": "문1_01_7",
-   "codebook_description": "전략별 활용: 핵심 상품에 집중하는 전략",
-   "codebook_values": [
-    "0. 활용안함 (해당없음)",
-    "1. 매우낮음",
-    "2. 낮음",
-    "3. 보통",
-    "4. 높음",
-    "5. 매우높음"
-   ],
-   "questionnaire_item": "문1-1 ⑦",
-   "questionnaire_text": "기존 고객층을 만족시키기 위한 전략",
-   "questionnaire_stem": "지난 3년간(2021~2023년) 귀사는 아래의 전략들을 활용하였습니까? 각 전략이 귀사의 경제적 성과에 얼마나 중요하게 영향을 미쳤는지 중요도를 평가해 주십시오. (0 활용안함(해당없음), 1 매우낮음 ~ 5 매우높음)",
-   "codebook_erratum": "Codebook row repeats the Q1K1_6 description ('핵심 상품에 집중하는 전략'); the questionnaire item ⑦ is '기존 고객층을 만족시키기 위한 전략'. Questionnaire wording is authoritative."
-  },
-  "Q1K1_8": {
-   "codebook_question": "문1_01_8",
-   "codebook_description": "전략별 활용: 새로운 고객층을 확보하기 위한 전략",
-   "codebook_values": [
-    "0. 활용안함 (해당없음)",
-    "1. 매우낮음",
-    "2. 낮음",
-    "3. 보통",
-    "4. 높음",
-    "5. 매우높음"
-   ],
-   "questionnaire_item": "문1-1 ⑧",
-   "questionnaire_text": "새로운 고객층을 확보하기 위한 전략",
-   "questionnaire_stem": "지난 3년간(2021~2023년) 귀사는 아래의 전략들을 활용하였습니까? 각 전략이 귀사의 경제적 성과에 얼마나 중요하게 영향을 미쳤는지 중요도를 평가해 주십시오. (0 활용안함(해당없음), 1 매우낮음 ~ 5 매우높음)"
-  },
-  "Q1K2_1": {
-   "codebook_question": "문1_02_1",
-   "codebook_description": "전략별 활용: 고객 맞춤형으로 특화된 상품에 초점을 둔 전략",
-   "codebook_values": [
-    "0. 해당없음",
-    "1. 매우낮음",
-    "2. 낮음",
-    "3. 보통",
-    "4. 높음",
-    "5. 매우높음"
-   ],
-   "questionnaire_item": "문1-2 ①",
-   "questionnaire_text": "상품(제품 또는 서비스)이 빠르게 구식이 되어버림",
-   "questionnaire_stem": "지난 3년간(2021~2023년) 아래의 각 시장 환경 상황이 귀사가 직면했던 상황을 얼마나 잘 설명하고 있는지 설명도를 평가해 주십시오. (0 해당없음, 1 매우낮음 ~ 5 매우높음)",
-   "codebook_erratum": "Codebook row repeats the Q1K1_10 description ('고객 맞춤형으로 특화된 상품에 초점을 둔 전략'); the questionnaire item 문1-2 ① is '상품(제품 또는 서비스)이 빠르게 구식이 되어버림'. Questionnaire wording is authoritative."
-  },
-  "Q1K2_2": {
-   "codebook_question": "문1_02_2",
-   "codebook_description": "시장환경 상황: 미래 기술 발전을 예측하기 어려움",
-   "codebook_values": [
-    "0. 해당없음",
-    "1. 매우낮음",
-    "2. 낮음",
-    "3. 보통",
-    "4. 높음",
-    "5. 매우높음"
-   ],
-   "questionnaire_item": "문1-2 ②",
-   "questionnaire_text": "미래 기술 발전을 예측하기 어려움",
-   "questionnaire_stem": "지난 3년간(2021~2023년) 아래의 각 시장 환경 상황이 귀사가 직면했던 상황을 얼마나 잘 설명하고 있는지 설명도를 평가해 주십시오. (0 해당없음, 1 매우낮음 ~ 5 매우높음)"
-  },
-  "Q1K2_3": {
-   "codebook_question": "문1_02_3",
-   "codebook_description": "시장환경 상황: 경쟁사 상품들이 귀사의 상품들을 쉽게 대체함",
-   "codebook_values": [
-    "0. 해당없음",
-    "1. 매우낮음",
-    "2. 낮음",
-    "3. 보통",
-    "4. 높음",
-    "5. 매우높음"
-   ],
-   "questionnaire_item": "문1-2 ③",
-   "questionnaire_text": "경쟁사 상품들이 귀사의 상품들을 쉽게 대체함",
-   "questionnaire_stem": "지난 3년간(2021~2023년) 아래의 각 시장 환경 상황이 귀사가 직면했던 상황을 얼마나 잘 설명하고 있는지 설명도를 평가해 주십시오. (0 해당없음, 1 매우낮음 ~ 5 매우높음)"
-  },
-  "Q1K2_4": {
-   "codebook_question": "문1_02_4",
-   "codebook_description": "시장환경 상황: 새로운 경쟁사의 진입이 귀사의 시장 지위를 위협합",
-   "codebook_values": [
-    "0. 해당없음",
-    "1. 매우낮음",
-    "2. 낮음",
-    "3. 보통",
-    "4. 높음",
-    "5. 매우높음"
-   ],
-   "questionnaire_item": "문1-2 ④",
-   "questionnaire_text": "새로운 경쟁사의 진입이 귀사의 시장 지위를 위협함",
-   "questionnaire_stem": "지난 3년간(2021~2023년) 아래의 각 시장 환경 상황이 귀사가 직면했던 상황을 얼마나 잘 설명하고 있는지 설명도를 평가해 주십시오. (0 해당없음, 1 매우낮음 ~ 5 매우높음)"
-  },
-  "Q1K2_5": {
-   "codebook_question": "문1_02_5",
-   "codebook_description": "시장환경 상황: 경쟁사의 행동을 예측하기 어려움",
-   "codebook_values": [
-    "0. 해당없음",
-    "1. 매우낮음",
-    "2. 낮음",
-    "3. 보통",
-    "4. 높음",
-    "5. 매우높음"
-   ],
-   "questionnaire_item": "문1-2 ⑤",
-   "questionnaire_text": "경쟁사의 행동을 예측하기 어려움",
-   "questionnaire_stem": "지난 3년간(2021~2023년) 아래의 각 시장 환경 상황이 귀사가 직면했던 상황을 얼마나 잘 설명하고 있는지 설명도를 평가해 주십시오. (0 해당없음, 1 매우낮음 ~ 5 매우높음)"
-  },
-  "Q1K2_6": {
-   "codebook_question": "문1_02_6",
-   "codebook_description": "시장환경 상황: 수요의 변화를 예측하기 어려움",
-   "codebook_values": [
-    "0. 해당없음",
-    "1. 매우낮음",
-    "2. 낮음",
-    "3. 보통",
-    "4. 높음",
-    "5. 매우높음"
-   ],
-   "questionnaire_item": "문1-2 ⑥",
-   "questionnaire_text": "수요의 변화를 예측하기 어려움",
-   "questionnaire_stem": "지난 3년간(2021~2023년) 아래의 각 시장 환경 상황이 귀사가 직면했던 상황을 얼마나 잘 설명하고 있는지 설명도를 평가해 주십시오. (0 해당없음, 1 매우낮음 ~ 5 매우높음)"
-  },
-  "Q1K2_7": {
-   "codebook_question": "문1_02_7",
-   "codebook_description": "시장환경 상황: 해외 경쟁사들과의 경쟁이 치열함",
-   "codebook_values": [
-    "0. 해당없음",
-    "1. 매우낮음",
-    "2. 낮음",
-    "3. 보통",
-    "4. 높음",
-    "5. 매우높음"
-   ],
-   "questionnaire_item": "문1-2 ⑦",
-   "questionnaire_text": "해외 경쟁사들과의 경쟁이 치열함",
-   "questionnaire_stem": "지난 3년간(2021~2023년) 아래의 각 시장 환경 상황이 귀사가 직면했던 상황을 얼마나 잘 설명하고 있는지 설명도를 평가해 주십시오. (0 해당없음, 1 매우낮음 ~ 5 매우높음)"
-  },
-  "Q1K2_8": {
-   "codebook_question": "문1_02_8",
-   "codebook_description": "시장환경 상황: 가격 인상이 고객의 손실을 초래함",
-   "codebook_values": [
-    "0. 해당없음",
-    "1. 매우낮음",
-    "2. 낮음",
-    "3. 보통",
-    "4. 높음",
-    "5. 매우높음"
-   ],
-   "questionnaire_item": "문1-2 ⑧",
-   "questionnaire_text": "가격 인상이 고객의 손실을 초래함",
-   "questionnaire_stem": "지난 3년간(2021~2023년) 아래의 각 시장 환경 상황이 귀사가 직면했던 상황을 얼마나 잘 설명하고 있는지 설명도를 평가해 주십시오. (0 해당없음, 1 매우낮음 ~ 5 매우높음)"
-  },
-  "Q5_1": {
-   "codebook_question": "문5_1",
-   "codebook_description": "신상품 출시여부: 귀사의 기존 제품 대비 새롭거나 획기적으로 개선된 제품",
-   "codebook_values": [
-    "1. 예",
-    "0. 아니오"
-   ],
-   "questionnaire_item": "문5 ①",
-   "questionnaire_text": "(제품혁신) 귀사의 기존 제품 대비 새롭거나 획기적으로 개선된 제품",
-   "questionnaire_stem": "지난 3년간(2021~2023년) 귀사는 아래 상품혁신 유형에서, 귀사의 기존 상품(제품 또는 서비스) 대비 새롭거나 획기적으로 개선된 상품을 출시하였습니까? (1 예 / 0 아니오)"
-  },
-  "Q5_2": {
-   "codebook_question": "문5_2",
-   "codebook_description": "신상품 출시여부: 귀사의 기존 서비스 대비 새롭거나 획기적으로 개선된 서비스",
-   "codebook_values": [
-    "1. 예",
-    "0. 아니오"
-   ],
-   "questionnaire_item": "문5 ②",
-   "questionnaire_text": "(서비스혁신) 귀사의 기존 서비스 대비 새롭거나 획기적으로 개선된 서비스",
-   "questionnaire_stem": "지난 3년간(2021~2023년) 귀사는 아래 상품혁신 유형에서, 귀사의 기존 상품(제품 또는 서비스) 대비 새롭거나 획기적으로 개선된 상품을 출시하였습니까? (1 예 / 0 아니오)"
-  },
-  "Q9_1": {
-   "codebook_question": "문9_1",
-   "codebook_description": "비즈니스프로세스 혁신 적용: 상품 생산 및 개발 또는 서비스 제공 방법",
-   "codebook_values": [
-    "1. 예",
-    "0. 아니오"
-   ],
-   "questionnaire_item": "문9 ①",
-   "questionnaire_text": "상품 생산 및 개발 또는 서비스 제공 방법",
-   "questionnaire_stem": "지난 3년간(2021~2023년) 귀사는 아래 비즈니스프로세스혁신 유형에서 귀사의 기존 절차ㆍ방법 대비 새롭거나 획기적으로 개선된 비즈니스프로세스를 적용하였습니까? (1 예 / 0 아니오)"
-  },
-  "Q9_2": {
-   "codebook_question": "문9_2",
-   "codebook_description": "비즈니스프로세스 혁신 적용: 물류 및 배송 또는 유통 방법",
-   "codebook_values": [
-    "1. 예",
-    "0. 아니오"
-   ],
-   "questionnaire_item": "문9 ②",
-   "questionnaire_text": "물류 및 배송 또는 유통 방법",
-   "questionnaire_stem": "지난 3년간(2021~2023년) 귀사는 아래 비즈니스프로세스혁신 유형에서 귀사의 기존 절차ㆍ방법 대비 새롭거나 획기적으로 개선된 비즈니스프로세스를 적용하였습니까? (1 예 / 0 아니오)"
-  },
-  "Q9_3": {
-   "codebook_question": "문9_3",
-   "codebook_description": "비즈니스프로세스 혁신 적용: 정보처리 또는 통신 방법",
-   "codebook_values": [
-    "1. 예",
-    "0. 아니오"
-   ],
-   "questionnaire_item": "문9 ③",
-   "questionnaire_text": "정보처리 또는 통신 방법",
-   "questionnaire_stem": "지난 3년간(2021~2023년) 귀사는 아래 비즈니스프로세스혁신 유형에서 귀사의 기존 절차ㆍ방법 대비 새롭거나 획기적으로 개선된 비즈니스프로세스를 적용하였습니까? (1 예 / 0 아니오)"
-  },
-  "Q9_4": {
-   "codebook_question": "문9_4",
-   "codebook_description": "비즈니스프로세스 혁신 적용: 회계 또는 기타 행정 업무 방법",
-   "codebook_values": [
-    "1. 예",
-    "0. 아니오"
-   ],
-   "questionnaire_item": "문9 ④",
-   "questionnaire_text": "회계 또는 기타 행정 업무 방법",
-   "questionnaire_stem": "지난 3년간(2021~2023년) 귀사는 아래 비즈니스프로세스혁신 유형에서 귀사의 기존 절차ㆍ방법 대비 새롭거나 획기적으로 개선된 비즈니스프로세스를 적용하였습니까? (1 예 / 0 아니오)"
-  },
-  "Q9_5": {
-   "codebook_question": "문9_5",
-   "codebook_description": "비즈니스프로세스 혁신 적용: 절차 또는 대외 관계 구축을 위한 비즈니스 관행",
-   "codebook_values": [
-    "1. 예",
-    "0. 아니오"
-   ],
-   "questionnaire_item": "문9 ⑤",
-   "questionnaire_text": "절차 또는 대외 관계 구축을 위한 비즈니스 관행",
-   "questionnaire_stem": "지난 3년간(2021~2023년) 귀사는 아래 비즈니스프로세스혁신 유형에서 귀사의 기존 절차ㆍ방법 대비 새롭거나 획기적으로 개선된 비즈니스프로세스를 적용하였습니까? (1 예 / 0 아니오)"
-  },
-  "Q9_6": {
-   "codebook_question": "문9_6",
-   "codebook_description": "비즈니스프로세스 혁신 적용: 업무 분장 및 의사 결정 또는 인적 자원 관리의 구성 방법",
-   "codebook_values": [
-    "1. 예",
-    "0. 아니오"
-   ],
-   "questionnaire_item": "문9 ⑥",
-   "questionnaire_text": "업무 분장 및 의사 결정 또는 인적 자원 관리의 구성 방법",
-   "questionnaire_stem": "지난 3년간(2021~2023년) 귀사는 아래 비즈니스프로세스혁신 유형에서 귀사의 기존 절차ㆍ방법 대비 새롭거나 획기적으로 개선된 비즈니스프로세스를 적용하였습니까? (1 예 / 0 아니오)"
-  },
-  "Q9_7": {
-   "codebook_question": "문9_7",
-   "codebook_description": "비즈니스프로세스 혁신 적용: 판촉(프로모션), 포장(패키징), 가격, 상품 배치 또는 애프터서비스(A/S)를 위한 마케팅 방법",
-   "codebook_values": [
-    "1. 예",
-    "0. 아니오"
-   ],
-   "questionnaire_item": "문9 ⑦",
-   "questionnaire_text": "판촉(프로모션), 포장(패키징), 가격, 상품 배치 또는 애프터서비스(A/S)를 위한 마케팅 방법",
-   "questionnaire_stem": "지난 3년간(2021~2023년) 귀사는 아래 비즈니스프로세스혁신 유형에서 귀사의 기존 절차ㆍ방법 대비 새롭거나 획기적으로 개선된 비즈니스프로세스를 적용하였습니까? (1 예 / 0 아니오)"
-  },
-  "Q11_2": {
-   "codebook_question": "문11_2",
-   "codebook_description": "혁신활동여부: 2023년 말 기준, 계속 진행 중이었던 혁신활동",
-   "codebook_values": [
-    "1. 예",
-    "0. 아니오"
-   ],
-   "questionnaire_item": "문11 ②",
-   "questionnaire_text": "2023년 말 기준, 계속 진행 중이었던 혁신활동",
-   "questionnaire_stem": "지난 3년간(2021~2023년) 귀사는 아래와 같은 혁신활동을 하였습니까? (1 예 / 0 아니오)"
-  },
-  "Q11_3": {
-   "codebook_question": "문11_3",
-   "codebook_description": "혁신활동여부: 중도포기 또는 중단된 혁신활동",
-   "codebook_values": [
-    "1. 예",
-    "0. 아니오"
-   ],
-   "questionnaire_item": "문11 ③",
-   "questionnaire_text": "중도포기 또는 중단된 혁신활동",
-   "questionnaire_stem": "지난 3년간(2021~2023년) 귀사는 아래와 같은 혁신활동을 하였습니까? (1 예 / 0 아니오)"
-  },
-  "Q11_4": {
-   "codebook_question": "문11_4",
-   "codebook_description": "혁신활동여부: 독자수행 R&D",
-   "codebook_values": [
-    "1. 예",
-    "0. 아니오"
-   ],
-   "questionnaire_item": "문11 ④",
-   "questionnaire_text": "귀사 내부에서 전체를 독자적으로 자체수행한 연구개발(R&D) 활동",
-   "questionnaire_stem": "지난 3년간(2021~2023년) 귀사는 아래와 같은 혁신활동을 하였습니까? (1 예 / 0 아니오)"
-  },
-  "Q11_5": {
-   "codebook_question": "문11_5",
-   "codebook_description": "혁신활동여부: 공동협력 R&D",
-   "codebook_values": [
-    "1. 예",
-    "0. 아니오"
-   ],
-   "questionnaire_item": "문11 ⑤",
-   "questionnaire_text": "귀사와 타 기업 또는 타 기관이 계약을 통해 공동으로 협력하여 수행한 연구개발(R&D) 활동",
-   "questionnaire_stem": "지난 3년간(2021~2023년) 귀사는 아래와 같은 혁신활동을 하였습니까? (1 예 / 0 아니오)"
-  },
-  "Q20_1": {
-   "codebook_question": "문20_1",
-   "codebook_description": "정부지원제도 중요도: 조세지원",
-   "codebook_values": [
-    "0. 활용안함",
-    "1. 매우낮음",
-    "2. 낮음",
-    "3. 보통",
-    "4. 높음",
-    "5. 매우높음"
-   ],
-   "questionnaire_item": "문20 ①",
-   "questionnaire_text": "조세지원: 연구･인력개발 및 산업기술 관련 세액공제 또는 감면",
-   "questionnaire_stem": "지난 3년간(2021~2023년) 귀사는 아래의 정부지원제도를 활용한 적이 있었습니까? 활용한 적이 있었다면, 각 지원제도가 귀사의 혁신활동에 얼마나 중요하게 도움이 되었는지 중요도를 평가하여 주십시오. (0 활용 안함, 1 매우낮음 ~ 5 매우높음)"
-  },
-  "Q20_2": {
-   "codebook_question": "문20_2",
-   "codebook_description": "정부지원제도 중요도: 자금지원",
-   "codebook_values": [
-    "0. 활용안함",
-    "1. 매우낮음",
-    "2. 낮음",
-    "3. 보통",
-    "4. 높음",
-    "5. 매우높음"
-   ],
-   "questionnaire_item": "문20 ②",
-   "questionnaire_text": "자금지원: 보조금 지원, 국가연구개발사업 참여 등",
-   "questionnaire_stem": "지난 3년간(2021~2023년) 귀사는 아래의 정부지원제도를 활용한 적이 있었습니까? 활용한 적이 있었다면, 각 지원제도가 귀사의 혁신활동에 얼마나 중요하게 도움이 되었는지 중요도를 평가하여 주십시오. (0 활용 안함, 1 매우낮음 ~ 5 매우높음)"
-  },
-  "Q20_3": {
-   "codebook_question": "문20_3",
-   "codebook_description": "정부지원제도 중요도: 금융지원",
-   "codebook_values": [
-    "0. 활용안함",
-    "1. 매우낮음",
-    "2. 낮음",
-    "3. 보통",
-    "4. 높음",
-    "5. 매우높음"
-   ],
-   "questionnaire_item": "문20 ③",
-   "questionnaire_text": "금융지원: 투･융자, 보증, 기술금융 지원, 보증 연계 기술평가, 연구개발 보증 등",
-   "questionnaire_stem": "지난 3년간(2021~2023년) 귀사는 아래의 정부지원제도를 활용한 적이 있었습니까? 활용한 적이 있었다면, 각 지원제도가 귀사의 혁신활동에 얼마나 중요하게 도움이 되었는지 중요도를 평가하여 주십시오. (0 활용 안함, 1 매우낮음 ~ 5 매우높음)"
-  },
-  "Q20_4": {
-   "codebook_question": "문20_4",
-   "codebook_description": "정부지원제도 중요도: 인력지원",
-   "codebook_values": [
-    "0. 활용안함",
-    "1. 매우낮음",
-    "2. 낮음",
-    "3. 보통",
-    "4. 높음",
-    "5. 매우높음"
-   ],
-   "questionnaire_item": "문20 ④",
-   "questionnaire_text": "인력지원: 인력지원, 채용지원, 고용추천, 파견, 인력양성, 초빙, 기술인력 지원센터 등",
-   "questionnaire_stem": "지난 3년간(2021~2023년) 귀사는 아래의 정부지원제도를 활용한 적이 있었습니까? 활용한 적이 있었다면, 각 지원제도가 귀사의 혁신활동에 얼마나 중요하게 도움이 되었는지 중요도를 평가하여 주십시오. (0 활용 안함, 1 매우낮음 ~ 5 매우높음)"
-  },
-  "Q20_5": {
-   "codebook_question": "문20_5",
-   "codebook_description": "정부지원제도 중요도: 기술지원",
-   "codebook_values": [
-    "0. 활용안함",
-    "1. 매우낮음",
-    "2. 낮음",
-    "3. 보통",
-    "4. 높음",
-    "5. 매우높음"
-   ],
-   "questionnaire_item": "문20 ⑤",
-   "questionnaire_text": "기술지원: 기술개발, 기술사업화/이전, 특허 전략, 인프라 구축/활용 등",
-   "questionnaire_stem": "지난 3년간(2021~2023년) 귀사는 아래의 정부지원제도를 활용한 적이 있었습니까? 활용한 적이 있었다면, 각 지원제도가 귀사의 혁신활동에 얼마나 중요하게 도움이 되었는지 중요도를 평가하여 주십시오. (0 활용 안함, 1 매우낮음 ~ 5 매우높음)"
-  },
-  "Q20_6": {
-   "codebook_question": "문20_6",
-   "codebook_description": "정부지원제도 중요도: 인증지원",
-   "codebook_values": [
-    "0. 활용안함",
-    "1. 매우낮음",
-    "2. 낮음",
-    "3. 보통",
-    "4. 높음",
-    "5. 매우높음"
-   ],
-   "questionnaire_item": "문20 ⑥",
-   "questionnaire_text": "인증지원: 기업인증, 기술/성능인증, 시상 등",
-   "questionnaire_stem": "지난 3년간(2021~2023년) 귀사는 아래의 정부지원제도를 활용한 적이 있었습니까? 활용한 적이 있었다면, 각 지원제도가 귀사의 혁신활동에 얼마나 중요하게 도움이 되었는지 중요도를 평가하여 주십시오. (0 활용 안함, 1 매우낮음 ~ 5 매우높음)"
-  },
-  "Q20_7": {
-   "codebook_question": "문20_7",
-   "codebook_description": "정부지원제도 중요도: 구매지원",
-   "codebook_values": [
-    "0. 활용안함",
-    "1. 매우낮음",
-    "2. 낮음",
-    "3. 보통",
-    "4. 높음",
-    "5. 매우높음"
-   ],
-   "questionnaire_item": "문20 ⑦",
-   "questionnaire_text": "구매지원: 공공구매, 우선구매 추천, 우수상품 지정 등",
-   "questionnaire_stem": "지난 3년간(2021~2023년) 귀사는 아래의 정부지원제도를 활용한 적이 있었습니까? 활용한 적이 있었다면, 각 지원제도가 귀사의 혁신활동에 얼마나 중요하게 도움이 되었는지 중요도를 평가하여 주십시오. (0 활용 안함, 1 매우낮음 ~ 5 매우높음)"
-  },
-  "Q21_1": {
-   "codebook_question": "문21_1",
-   "codebook_description": "정부 규제별 혁신 영향 정도: 독점 규제에 의한 경쟁 제한",
-   "codebook_values": [
-    "0. 해당없음",
-    "1. 매우저해",
-    "2. 다소저해",
-    "3. 영향없음",
-    "4. 다소촉진",
-    "5. 매우촉진"
-   ],
-   "questionnaire_item": "문21 ①",
-   "questionnaire_text": "독점 규제에 의한 경쟁 제한",
-   "questionnaire_stem": "아래는 기업 혁신활동에 영향을 줄 수 있는 규제를 유형별로 제시한 것입니다. 지난 3년간(2021~2023년) 아래의 규제가 귀사의 혁신활동을 촉진하였습니까, 아니면 저해하였습니까? 그 영향의 방향과 수준을 평가하여 주십시오. (0 해당없음, 1 매우저해, 2 다소저해, 3 영향없음, 4 다소촉진, 5 매우촉진)"
-  },
-  "Q21_2": {
-   "codebook_question": "문21_2",
-   "codebook_description": "정부 규제별 혁신 영향 정도: 가격 제한",
-   "codebook_values": [
-    "0. 해당없음",
-    "1. 매우저해",
-    "2. 다소저해",
-    "3. 영향없음",
-    "4. 다소촉진",
-    "5. 매우촉진"
-   ],
-   "questionnaire_item": "문21 ②",
-   "questionnaire_text": "가격 제한",
-   "questionnaire_stem": "아래는 기업 혁신활동에 영향을 줄 수 있는 규제를 유형별로 제시한 것입니다. 지난 3년간(2021~2023년) 아래의 규제가 귀사의 혁신활동을 촉진하였습니까, 아니면 저해하였습니까? 그 영향의 방향과 수준을 평가하여 주십시오. (0 해당없음, 1 매우저해, 2 다소저해, 3 영향없음, 4 다소촉진, 5 매우촉진)"
-  },
-  "Q21_3": {
-   "codebook_question": "문21_3",
-   "codebook_description": "정부 규제별 혁신 영향 정도: 공공재화/서비스 민간 진입 규제",
-   "codebook_values": [
-    "0. 해당없음",
-    "1. 매우저해",
-    "2. 다소저해",
-    "3. 영향없음",
-    "4. 다소촉진",
-    "5. 매우촉진"
-   ],
-   "questionnaire_item": "문21 ③",
-   "questionnaire_text": "공공재화/서비스 민간 진입 규제",
-   "questionnaire_stem": "아래는 기업 혁신활동에 영향을 줄 수 있는 규제를 유형별로 제시한 것입니다. 지난 3년간(2021~2023년) 아래의 규제가 귀사의 혁신활동을 촉진하였습니까, 아니면 저해하였습니까? 그 영향의 방향과 수준을 평가하여 주십시오. (0 해당없음, 1 매우저해, 2 다소저해, 3 영향없음, 4 다소촉진, 5 매우촉진)"
-  },
-  "Q21_4": {
-   "codebook_question": "문21_4",
-   "codebook_description": "정부 규제별 혁신 영향 정도: 중소기업 적합업종 규제",
-   "codebook_values": [
-    "0. 해당없음",
-    "1. 매우저해",
-    "2. 다소저해",
-    "3. 영향없음",
-    "4. 다소촉진",
-    "5. 매우촉진"
-   ],
-   "questionnaire_item": "문21 ④",
-   "questionnaire_text": "중소기업 적합업종 규제",
-   "questionnaire_stem": "아래는 기업 혁신활동에 영향을 줄 수 있는 규제를 유형별로 제시한 것입니다. 지난 3년간(2021~2023년) 아래의 규제가 귀사의 혁신활동을 촉진하였습니까, 아니면 저해하였습니까? 그 영향의 방향과 수준을 평가하여 주십시오. (0 해당없음, 1 매우저해, 2 다소저해, 3 영향없음, 4 다소촉진, 5 매우촉진)"
-  },
-  "Q21_5": {
-   "codebook_question": "문21_5",
-   "codebook_description": "정부 규제별 혁신 영향 정도: 금융 시장 규제와 은산분리",
-   "codebook_values": [
-    "0. 해당없음",
-    "1. 매우저해",
-    "2. 다소저해",
-    "3. 영향없음",
-    "4. 다소촉진",
-    "5. 매우촉진"
-   ],
-   "questionnaire_item": "문21 ⑤",
-   "questionnaire_text": "금융 시장 규제와 은산분리",
-   "questionnaire_stem": "아래는 기업 혁신활동에 영향을 줄 수 있는 규제를 유형별로 제시한 것입니다. 지난 3년간(2021~2023년) 아래의 규제가 귀사의 혁신활동을 촉진하였습니까, 아니면 저해하였습니까? 그 영향의 방향과 수준을 평가하여 주십시오. (0 해당없음, 1 매우저해, 2 다소저해, 3 영향없음, 4 다소촉진, 5 매우촉진)"
-  },
-  "Q21_6": {
-   "codebook_question": "문21_6",
-   "codebook_description": "정부 규제별 혁신 영향 정도: 환경상의 규제",
-   "codebook_values": [
-    "0. 해당없음",
-    "1. 매우저해",
-    "2. 다소저해",
-    "3. 영향없음",
-    "4. 다소촉진",
-    "5. 매우촉진"
-   ],
-   "questionnaire_item": "문21 ⑥",
-   "questionnaire_text": "환경상의 규제",
-   "questionnaire_stem": "아래는 기업 혁신활동에 영향을 줄 수 있는 규제를 유형별로 제시한 것입니다. 지난 3년간(2021~2023년) 아래의 규제가 귀사의 혁신활동을 촉진하였습니까, 아니면 저해하였습니까? 그 영향의 방향과 수준을 평가하여 주십시오. (0 해당없음, 1 매우저해, 2 다소저해, 3 영향없음, 4 다소촉진, 5 매우촉진)"
-  },
-  "Q21_7": {
-   "codebook_question": "문21_7",
-   "codebook_description": "정부 규제별 혁신 영향 정도: 산업안전 및 보건 규제",
-   "codebook_values": [
-    "0. 해당없음",
-    "1. 매우저해",
-    "2. 다소저해",
-    "3. 영향없음",
-    "4. 다소촉진",
-    "5. 매우촉진"
-   ],
-   "questionnaire_item": "문21 ⑦",
-   "questionnaire_text": "산업안전 및 보건 규제",
-   "questionnaire_stem": "아래는 기업 혁신활동에 영향을 줄 수 있는 규제를 유형별로 제시한 것입니다. 지난 3년간(2021~2023년) 아래의 규제가 귀사의 혁신활동을 촉진하였습니까, 아니면 저해하였습니까? 그 영향의 방향과 수준을 평가하여 주십시오. (0 해당없음, 1 매우저해, 2 다소저해, 3 영향없음, 4 다소촉진, 5 매우촉진)"
-  },
-  "Q21_8": {
-   "codebook_question": "문21_8",
-   "codebook_description": "정부 규제별 혁신 영향 정도: 소비자안전 및 위생 규제",
-   "codebook_values": [
-    "0. 해당없음",
-    "1. 매우저해",
-    "2. 다소저해",
-    "3. 영향없음",
-    "4. 다소촉진",
-    "5. 매우촉진"
-   ],
-   "questionnaire_item": "문21 ⑧",
-   "questionnaire_text": "소비자안전 및 위생 규제",
-   "questionnaire_stem": "아래는 기업 혁신활동에 영향을 줄 수 있는 규제를 유형별로 제시한 것입니다. 지난 3년간(2021~2023년) 아래의 규제가 귀사의 혁신활동을 촉진하였습니까, 아니면 저해하였습니까? 그 영향의 방향과 수준을 평가하여 주십시오. (0 해당없음, 1 매우저해, 2 다소저해, 3 영향없음, 4 다소촉진, 5 매우촉진)"
-  },
-  "Q21_9": {
-   "codebook_question": "문21_9",
-   "codebook_description": "정부 규제별 혁신 영향 정도: 근로(고용/노동) 기준과 규제",
-   "codebook_values": [
-    "0. 해당없음",
-    "1. 매우저해",
-    "2. 다소저해",
-    "3. 영향없음",
-    "4. 다소촉진",
-    "5. 매우촉진"
-   ],
-   "questionnaire_item": "문21 ⑨",
-   "questionnaire_text": "근로(고용/노동) 기준과 규제",
-   "questionnaire_stem": "아래는 기업 혁신활동에 영향을 줄 수 있는 규제를 유형별로 제시한 것입니다. 지난 3년간(2021~2023년) 아래의 규제가 귀사의 혁신활동을 촉진하였습니까, 아니면 저해하였습니까? 그 영향의 방향과 수준을 평가하여 주십시오. (0 해당없음, 1 매우저해, 2 다소저해, 3 영향없음, 4 다소촉진, 5 매우촉진)"
-  },
-  "Q21_10": {
-   "codebook_question": "문21_10",
-   "codebook_description": "정부 규제별 혁신 영향 정도: 창업 조건 관련 규정",
-   "codebook_values": [
-    "0. 해당없음",
-    "1. 매우저해",
-    "2. 다소저해",
-    "3. 영향없음",
-    "4. 다소촉진",
-    "5. 매우촉진"
-   ],
-   "questionnaire_item": "문21 ⑩",
-   "questionnaire_text": "창업 조건 관련 규정",
-   "questionnaire_stem": "아래는 기업 혁신활동에 영향을 줄 수 있는 규제를 유형별로 제시한 것입니다. 지난 3년간(2021~2023년) 아래의 규제가 귀사의 혁신활동을 촉진하였습니까, 아니면 저해하였습니까? 그 영향의 방향과 수준을 평가하여 주십시오. (0 해당없음, 1 매우저해, 2 다소저해, 3 영향없음, 4 다소촉진, 5 매우촉진)"
-  },
-  "Q21_11": {
-   "codebook_question": "문21_11",
-   "codebook_description": "정부 규제별 혁신 영향 정도: 특허, 상표권 등 지적재산(IP) 보호",
-   "codebook_values": [
-    "0. 해당없음",
-    "1. 매우저해",
-    "2. 다소저해",
-    "3. 영향없음",
-    "4. 다소촉진",
-    "5. 매우촉진"
-   ],
-   "questionnaire_item": "문21 ⑪",
-   "questionnaire_text": "특허, 상표권 등 지적재산(IP) 보호",
-   "questionnaire_stem": "아래는 기업 혁신활동에 영향을 줄 수 있는 규제를 유형별로 제시한 것입니다. 지난 3년간(2021~2023년) 아래의 규제가 귀사의 혁신활동을 촉진하였습니까, 아니면 저해하였습니까? 그 영향의 방향과 수준을 평가하여 주십시오. (0 해당없음, 1 매우저해, 2 다소저해, 3 영향없음, 4 다소촉진, 5 매우촉진)"
-  },
-  "Q22_1": {
-   "codebook_question": "문22_1",
-   "codebook_description": "기후변화 관련 요소: 기후변화와 관련된 정부 정책 또는 대책",
-   "codebook_values": [
-    "0. 영향받지않음",
-    "1. 매우낮음",
-    "2. 낮음",
-    "3. 보통",
-    "4. 높음",
-    "5. 매우높음"
-   ],
-   "questionnaire_item": "문22 ①",
-   "questionnaire_text": "기후변화와 관련된 정부 정책 또는 대책",
-   "questionnaire_stem": "지난 3년간(2021~2023년) 아래 기후변화와 관련된 요소들이 귀사의 기업 활동에 영향을 미쳤습니까? 영향을 미친 경우, 각 요소가 얼마나 중요하게 영향을 미쳤는지 중요도를 평가해 주십시오. (0 영향받지 않음, 1 매우낮음 ~ 5 매우높음)"
-  },
-  "Q22_2": {
-   "codebook_question": "문22_2",
-   "codebook_description": "기후변화 관련 요소: 기후변화 완화 또는 적응에 도움이 되는 상품에 대한 고객 수요 증가",
-   "codebook_values": [
-    "0. 영향받지않음",
-    "1. 매우낮음",
-    "2. 낮음",
-    "3. 보통",
-    "4. 높음",
-    "5. 매우높음"
-   ],
-   "questionnaire_item": "문22 ②",
-   "questionnaire_text": "기후변화 완화 또는 적응에 도움이 되는 상품(예: 저탄소 상품)에 대한 고객 수요 증가",
-   "questionnaire_stem": "지난 3년간(2021~2023년) 아래 기후변화와 관련된 요소들이 귀사의 기업 활동에 영향을 미쳤습니까? 영향을 미친 경우, 각 요소가 얼마나 중요하게 영향을 미쳤는지 중요도를 평가해 주십시오. (0 영향받지 않음, 1 매우낮음 ~ 5 매우높음)"
-  },
-  "Q22_3": {
-   "codebook_question": "문22_3",
-   "codebook_description": "기후변화 관련 요소: 기후변화에 따른 비용 또는 투입 요소 가격 증가",
-   "codebook_values": [
-    "0. 영향받지않음",
-    "1. 매우낮음",
-    "2. 낮음",
-    "3. 보통",
-    "4. 높음",
-    "5. 매우높음"
-   ],
-   "questionnaire_item": "문22 ③",
-   "questionnaire_text": "기후변화에 따른 비용 또는 투입 요소 가격 증가 (예: 보험료 인상, 물 가격 인상, 공정 또는 시설/시설의 개선/개조)",
-   "questionnaire_stem": "지난 3년간(2021~2023년) 아래 기후변화와 관련된 요소들이 귀사의 기업 활동에 영향을 미쳤습니까? 영향을 미친 경우, 각 요소가 얼마나 중요하게 영향을 미쳤는지 중요도를 평가해 주십시오. (0 영향받지 않음, 1 매우낮음 ~ 5 매우높음)"
-  },
-  "Q22_4": {
-   "codebook_question": "문22_4",
-   "codebook_description": "기후변화 관련 요소: 기상이변의 영향",
-   "codebook_values": [
-    "0. 영향받지않음",
-    "1. 매우낮음",
-    "2. 낮음",
-    "3. 보통",
-    "4. 높음",
-    "5. 매우높음"
-   ],
-   "questionnaire_item": "문22 ④",
-   "questionnaire_text": "기상이변의 영향 (예: 기상재해/교란)",
-   "questionnaire_stem": "지난 3년간(2021~2023년) 아래 기후변화와 관련된 요소들이 귀사의 기업 활동에 영향을 미쳤습니까? 영향을 미친 경우, 각 요소가 얼마나 중요하게 영향을 미쳤는지 중요도를 평가해 주십시오. (0 영향받지 않음, 1 매우낮음 ~ 5 매우높음)"
-  }
- },
+ ],
  "constructs": {
   "prod_innov": {
    "code_name": "prod_innov",
@@ -980,7 +1095,13 @@
    "code_name": "ind_support_rate",
    "items": [
     "업종",
-    "Q20_1-Q20_7"
+    "Q20_1",
+    "Q20_2",
+    "Q20_3",
+    "Q20_4",
+    "Q20_5",
+    "Q20_6",
+    "Q20_7"
    ],
    "rule": "share of firms in the same 업종 (KSIC 2-digit) with any Q20 item > 0",
    "paper_label": "Industry support rate (exclusion restriction)"

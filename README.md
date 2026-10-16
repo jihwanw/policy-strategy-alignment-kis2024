@@ -53,6 +53,7 @@ decimal (Q1K1_1 on PC1: 0.01 → 0.00; Q1K1_4 on PC1: 0.12 → 0.11) and nothing
 of the published table; the fresh output is stored as `results/pca_validation/pca_validation_rerun_20261016.json`.
 The rotation step and the CFA χ²/df/AGFI outputs had been lost from `pca_validation.py` after the archived file was written
 and were restored on 2026-10-16; a placeholder fallback for the CFA indices (used only when semopy is missing) was removed.
+Details: `docs/REPRODUCTION_LOG.md`. The survey-item audit (`survey_item_audit.py --strict`) passes on this repository.
 
 ## Variables
 
@@ -80,7 +81,7 @@ built from**, listed below and in `data/item_map_2024.json` (codebook row + ques
 | `sme` | SME (<100 employees) | 종사자규모 | 1 if size class <= 2 (fewer than 100 employees) |
 | `legal_corp` | Large-enterprise indicator (label corrected in proof; earlier drafts said 'legal-form / corporation indicator') | 법정유형 | 1 if 법정유형 == 1 (대기업) |
 | `metro` | Metropolitan region (Seoul, Busan, or Gyeonggi) | 지역 | 1 if 지역 in {1 서울, 2 부산, 9 경기} |
-| `ind_support_rate` | Industry support rate (exclusion restriction) | 업종, Q20_1-Q20_7 | share of firms in the same 업종 (KSIC 2-digit) with any Q20 item > 0 |
+| `ind_support_rate` | Industry support rate (exclusion restriction) | 업종, Q20_1, Q20_2, Q20_3, Q20_4, Q20_5, Q20_6, Q20_7 | share of firms in the same 업종 (KSIC 2-digit) with any Q20 item > 0 |
 
 ### Survey items (transcribed from the official 2024 questionnaire; codebook response values)
 

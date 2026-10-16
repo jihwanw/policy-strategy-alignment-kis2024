@@ -69,8 +69,8 @@ df.loc[(df['explore_score']>=em)&(df['exploit_score']>=xm), 'strategy'] = 'ambid
 df['ambidextrous'] = (df['strategy']=='ambidextrous').astype(int)
 
 # Support — baseline classification (tax incentives = exploitation)
-explore_support_base = ['Q20_2', 'Q20_5', 'Q20_3']           # grants
-exploit_support_base = ['Q20_1', 'Q20_4', 'Q20_6', 'Q20_7']  # tax + tech transfer + procurement
+explore_support_base = ['Q20_2', 'Q20_5', 'Q20_3']           # Q20_2 자금지원, Q20_5 기술지원, Q20_3 금융지원 = exploration-oriented support [codebook 문20; questionnaire 문20 ②⑤③]
+exploit_support_base = ['Q20_1', 'Q20_4', 'Q20_6', 'Q20_7']  # Q20_1 조세지원, Q20_4 인력지원, Q20_6 인증지원, Q20_7 구매지원 = exploitation-oriented support [codebook 문20; questionnaire 문20 ①④⑥⑦]
 df['has_explore_sup'] = (df[explore_support_base] > 0).any(axis=1).astype(int)
 df['has_exploit_sup'] = (df[exploit_support_base] > 0).any(axis=1).astype(int)
 df['has_any_sup']     = ((df[explore_support_base + exploit_support_base] > 0).any(axis=1)).astype(int)
@@ -114,7 +114,7 @@ df['rd_active']      = df['Q11_4']
 df['metro']          = df['지역'].isin([1, 2, 9]).astype(int)
 df['rnd_personnel']  = df['Q11_2']                       # Q11_2: innovation activity still ongoing at end-2023 [codebook 문11_2; questionnaire 문11-②]
 df['continuous_rd']  = df['Q11_3']                       # Q11_3: innovation activity abandoned or suspended [codebook 문11_3; questionnaire 문11-③]
-df['external_rd']    = df['Q11_5']                       # external R&D collaboration
+df['external_rd']    = df['Q11_5']                       # Q11_5: collaborative R&D with other firms/institutions (공동협력 R&D) [codebook 문11_5; questionnaire 문11-⑤]
 df['legal_corp']     = (df['법정유형']==1).astype(int)    # 법정유형 == 1: large enterprise (SBR 1 대기업/2 중기업/3 소기업) [codebook 리스트 정보]
 
 # Business-environment perceptions: Q21 regulation-impact items, Q22 climate-change items [questionnaire 문21, 문22]
