@@ -43,7 +43,7 @@ A reproduction check is simply: run steps 1–5 in place and inspect `git status
 is committed, so any numerical change is visible. All stochastic steps use `numpy.random.seed(42)`.
 `code/compare_json.py archived.json fresh.json` compares two result files numerically.
 
-**Verification on 2026-10-16** (macOS, Python 3.13, pandas 2.x, statsmodels 0.14, scikit-learn 1.x, semopy 2.x) against the
+**Verification on 2026-10-16** (macOS; Python 3.13.7, pandas 2.2.3, numpy 2.4.1, scipy 1.17.0, statsmodels 0.14.6, scikit-learn 1.8.0, matplotlib 3.10.8, semopy 2.3.11) against the
 archived files: steps 1, 2 and 8 reproduce byte-for-byte; step 3 reproduces all 134 numeric values exactly (the only change
 is a corrected text label for the ECOS series codes); step 5 reproduces to ~1e-14; the four published figures regenerate
 pixel-identically. Step 4 reproduces every statistic exactly (KMO, Bartlett, eigenvalues, unrotated loadings, α, CFA

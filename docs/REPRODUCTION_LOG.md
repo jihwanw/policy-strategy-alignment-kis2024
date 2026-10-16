@@ -1,8 +1,8 @@
 # Reproduction log
 
 ## 2026-10-16 — repository assembled and verified against the archived results
-Environment: macOS, Python 3.13 (`/Users/jihwanw/PhD/code/venv`), pandas 2.x, numpy 2.x, scipy, statsmodels 0.14,
-scikit-learn, semopy, matplotlib 3.10. Data: `KIS_2024_배포용(제조업).xlsx` (STEPI public-use file, 4,595 firms) via `KIS_2024_PATH`.
+Environment: macOS; Python 3.13.7, pandas 2.2.3, numpy 2.4.1, scipy 1.17.0, statsmodels 0.14.6, scikit-learn 1.8.0,
+matplotlib 3.10.8, semopy 2.3.11. Data: `KIS_2024_배포용(제조업).xlsx` (STEPI public-use file, 4,595 firms) via `KIS_2024_PATH`.
 
 | Script | Archived file | Result |
 |---|---|---|
