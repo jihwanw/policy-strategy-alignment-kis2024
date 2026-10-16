@@ -1,0 +1,84 @@
+{
+ "source_json": "Revision-02/results/revision02_required_analyses.json",
+ "json_key": "psm.smd_before / psm.smd_after",
+ "tick_label_changes": {
+  "rnd_personnel": "innov_ongoing",
+  "continuous_rd": "innov_abandoned",
+  "external_rd": "collaborative_rd",
+  "legal_corp": "large_enterprise",
+  "workforce_breadth": "regulation_impact",
+  "training_intensity": "climate_exposure"
+ },
+ "values_plotted": {
+  "rd_active": {
+   "before": 0.1182,
+   "after": 0.0049
+  },
+  "firm_age": {
+   "before": 0.0409,
+   "after": 0.0164
+  },
+  "sme": {
+   "before": 0.158,
+   "after": 0.0576
+  },
+  "log_employees": {
+   "before": 0.1536,
+   "after": 0.0593
+  },
+  "uncertainty": {
+   "before": 0.3752,
+   "after": 0.0661
+  },
+  "innov_ongoing": {
+   "before": 0.1096,
+   "after": 0.0705
+  },
+  "innov_abandoned": {
+   "before": 0.0063,
+   "after": 0.1272
+  },
+  "collaborative_rd": {
+   "before": 0.2589,
+   "after": 0.0369
+  },
+  "large_enterprise": {
+   "before": 0.1911,
+   "after": 0.1198
+  },
+  "regulation_impact": {
+   "before": 0.4324,
+   "after": 0.0385
+  },
+  "climate_exposure": {
+   "before": 0.412,
+   "after": 0.1055
+  },
+  "metro": {
+   "before": 0.0707,
+   "after": 0.0982
+  },
+  "explore_score": {
+   "before": 0.0147,
+   "after": 0.0218
+  },
+  "exploit_score": {
+   "before": 0.2889,
+   "after": 0.0585
+  },
+  "high_uncertainty": {
+   "before": 0.2144,
+   "after": 0.0979
+  },
+  "ambidextrous": {
+   "before": 0.0167,
+   "after": 0.1174
+  },
+  "ind_support_rate": {
+   "before": 0.0771,
+   "after": 0.0752
+  }
+ },
+ "mean_abs_smd_before": 0.1728660583556913,
+ "mean_abs_smd_after": 0.06893413991061391
+}

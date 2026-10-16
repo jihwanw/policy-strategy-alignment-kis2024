@@ -1,0 +1,36 @@
+{
+ "source": "data/KIS_2024_배포용(제조업).xlsx sheet 마이크로데이터",
+ "definition": {
+  "tax_uptake": "1 if Q20_1 > 0 (조세지원 used; codebook 문20_1: 0=활용안함)",
+  "Q11_4": "독자수행 R&D (codebook 문11_4)",
+  "Q11_3": "중도포기 또는 중단된 혁신활동 (codebook 문11_3)",
+  "Q11_2": "2023년 말 기준 계속 진행 중이었던 혁신활동 (codebook 문11_2)",
+  "Q5_1": "신상품 출시여부: 새롭거나 획기적으로 개선된 제품 (codebook 문5_1)"
+ },
+ "samples": {
+  "full_sample": {
+   "N": 4595,
+   "tax_uptake_share": 0.2618,
+   "r_tax_uptake_Q11_4": 0.3985,
+   "p_tax_uptake_Q11_4": 9.951318656926533e-175,
+   "r_tax_uptake_Q11_3": 0.0902,
+   "p_tax_uptake_Q11_3": 8.991083696097381e-10,
+   "r_tax_uptake_Q11_2": 0.3539,
+   "p_tax_uptake_Q11_2": 1.0967673226257249e-135,
+   "r_tax_uptake_Q5_1": 0.2722,
+   "p_tax_uptake_Q5_1": 7.431988758635434e-79
+  },
+  "supported_firms": {
+   "N": 1676,
+   "tax_uptake_share": 0.7178,
+   "r_tax_uptake_Q11_4": 0.1182,
+   "p_tax_uptake_Q11_4": 1.221456601348351e-06,
+   "r_tax_uptake_Q11_3": -0.0183,
+   "p_tax_uptake_Q11_3": 0.45445583669716105,
+   "r_tax_uptake_Q11_2": 0.1592,
+   "p_tax_uptake_Q11_2": 5.610932588628096e-11,
+   "r_tax_uptake_Q5_1": 0.087,
+   "p_tax_uptake_Q5_1": 0.0003650862185024357
+  }
+ }
+}

@@ -1,0 +1,23 @@
+{
+  "title": "Beyond additionality: How policy–strategy alignment shapes innovation outcomes: Evidence from Korean manufacturing firms",
+  "upload_type": "software",
+  "description": "Replication code and archived results for the article \"Beyond additionality: How policy–strategy alignment shapes innovation outcomes: Evidence from Korean manufacturing firms\" (Woo, 2026, Technology in Society, doi:10.1016/j.techsoc.2026.103561). The repository estimates every number reported in the article from the 2024 Korean Innovation Survey microdata (STEPI; licensed, not redistributed), regenerates the figures from the results JSON files, and documents every survey item used against the official codebook and questionnaire.",
+  "creators": [
+    {
+      "name": "Woo, Jihwan",
+      "affiliation": "Amazon Web Services, Seoul, Republic of Korea",
+      "orcid": "0000-0002-0424-0242"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": [
+    "innovation policy",
+    "policy-strategy alignment",
+    "strategic fit",
+    "exploration-exploitation",
+    "Heckman selection",
+    "Korean Innovation Survey",
+    "replication code"
+  ]
+}

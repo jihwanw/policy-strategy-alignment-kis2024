@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article and the archived release."
+title: "Beyond additionality: How policy–strategy alignment shapes innovation outcomes: Evidence from Korean manufacturing firms"
+type: software
+authors:
+  - family-names: Woo
+    given-names: Jihwan
+    orcid: "https://orcid.org/0000-0002-0424-0242"
+    affiliation: "Amazon Web Services, Seoul, Republic of Korea"
+license: MIT
+repository-code: "https://github.com/jihwanw/policy-strategy-alignment-kis2024"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Woo
+      given-names: Jihwan
+  title: "Beyond additionality: How policy–strategy alignment shapes innovation outcomes: Evidence from Korean manufacturing firms"
+  journal: "Technology in Society"
+  year: 2026
+  doi: "10.1016/j.techsoc.2026.103561"

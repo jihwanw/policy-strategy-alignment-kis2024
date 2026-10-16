@@ -1,0 +1,380 @@
+{
+  "strategy_robustness": {
+    "baseline": {
+      "mode": "baseline",
+      "exploration_items": [
+        "Q1K1_2",
+        "Q1K1_5",
+        "Q1K1_8"
+      ],
+      "exploitation_items": [
+        "Q1K1_1",
+        "Q1K1_3",
+        "Q1K1_4",
+        "Q1K1_7"
+      ],
+      "strategy_distribution": {
+        "ambidextrous": 1760,
+        "passive": 1368,
+        "exploitation": 862,
+        "exploration": 605
+      },
+      "sample_flow": {
+        "full_sample": 4595,
+        "unsupported": 2919,
+        "supported_total": 1676,
+        "passive_supported": 311,
+        "supported_non_passive_analysis": 1365,
+        "aligned": 1021,
+        "misaligned": 344
+      },
+      "first_stage": {
+        "model": "probit of any-support receipt",
+        "predictors": [
+          "explore_score",
+          "exploit_score",
+          "sme",
+          "firm_age",
+          "log_employees",
+          "ind_support_rate",
+          "metro",
+          "rnd_personnel",
+          "legal_corp"
+        ],
+        "n": 4595,
+        "pseudo_r2": 0.2254831129729773,
+        "industry_support_rate_is_exclusion_restriction": true,
+        "metro_is_included_in_both_stages": true
+      },
+      "preferred_models": {
+        "prod_innov": {
+          "coefficient": 0.008643684909038525,
+          "se_hc3": 0.023367553723829527,
+          "p_hc3": 0.7114561472936962,
+          "n": 1365,
+          "r2": 0.4670803155329941,
+          "aic_second_stage_lpm": 871.065349029021,
+          "model": "second-stage linear probability model with HC3 standard errors",
+          "sample": "supported, strategically active firms"
+        },
+        "bp_innov": {
+          "coefficient": 0.06220881475516771,
+          "se_hc3": 0.0270717329774875,
+          "p_hc3": 0.021566052344400538,
+          "n": 1365,
+          "r2": 0.39274170599120073,
+          "aic_second_stage_lpm": 1239.3558626883091,
+          "model": "second-stage linear probability model with HC3 standard errors",
+          "sample": "supported, strategically active firms"
+        }
+      }
+    },
+    "price_excluded": {
+      "mode": "price_excluded",
+      "exploration_items": [
+        "Q1K1_2",
+        "Q1K1_5",
+        "Q1K1_8"
+      ],
+      "exploitation_items": [
+        "Q1K1_1",
+        "Q1K1_4",
+        "Q1K1_7"
+      ],
+      "strategy_distribution": {
+        "ambidextrous": 1483,
+        "passive": 1285,
+        "exploitation": 945,
+        "exploration": 882
+      },
+      "sample_flow": {
+        "full_sample": 4595,
+        "unsupported": 2919,
+        "supported_total": 1676,
+        "passive_supported": 297,
+        "supported_non_passive_analysis": 1379,
+        "aligned": 1037,
+        "misaligned": 342
+      },
+      "first_stage": {
+        "model": "probit of any-support receipt",
+        "predictors": [
+          "explore_score",
+          "exploit_score",
+          "sme",
+          "firm_age",
+          "log_employees",
+          "ind_support_rate",
+          "metro",
+          "rnd_personnel",
+          "legal_corp"
+        ],
+        "n": 4595,
+        "pseudo_r2": 0.22581533022154066,
+        "industry_support_rate_is_exclusion_restriction": true,
+        "metro_is_included_in_both_stages": true
+      },
+      "preferred_models": {
+        "prod_innov": {
+          "coefficient": -0.0003613187468818266,
+          "se_hc3": 0.023752502383524013,
+          "p_hc3": 0.987863193232625,
+          "n": 1379,
+          "r2": 0.453492810257647,
+          "aic_second_stage_lpm": 918.6745491849106,
+          "model": "second-stage linear probability model with HC3 standard errors",
+          "sample": "supported, strategically active firms"
+        },
+        "bp_innov": {
+          "coefficient": 0.061436880172347316,
+          "se_hc3": 0.027254881839563143,
+          "p_hc3": 0.02418606789887677,
+          "n": 1379,
+          "r2": 0.3726663296482947,
+          "aic_second_stage_lpm": 1299.6049583389959,
+          "model": "second-stage linear probability model with HC3 standard errors",
+          "sample": "supported, strategically active firms"
+        }
+      }
+    },
+    "price_reassigned": {
+      "mode": "price_reassigned",
+      "exploration_items": [
+        "Q1K1_2",
+        "Q1K1_5",
+        "Q1K1_8",
+        "Q1K1_3"
+      ],
+      "exploitation_items": [
+        "Q1K1_1",
+        "Q1K1_4",
+        "Q1K1_7"
+      ],
+      "strategy_distribution": {
+        "ambidextrous": 1471,
+        "passive": 1224,
+        "exploitation": 957,
+        "exploration": 943
+      },
+      "sample_flow": {
+        "full_sample": 4595,
+        "unsupported": 2919,
+        "supported_total": 1676,
+        "passive_supported": 309,
+        "supported_non_passive_analysis": 1367,
+        "aligned": 1026,
+        "misaligned": 341
+      },
+      "first_stage": {
+        "model": "probit of any-support receipt",
+        "predictors": [
+          "explore_score",
+          "exploit_score",
+          "sme",
+          "firm_age",
+          "log_employees",
+          "ind_support_rate",
+          "metro",
+          "rnd_personnel",
+          "legal_corp"
+        ],
+        "n": 4595,
+        "pseudo_r2": 0.22074059457648398,
+        "industry_support_rate_is_exclusion_restriction": true,
+        "metro_is_included_in_both_stages": true
+      },
+      "preferred_models": {
+        "prod_innov": {
+          "coefficient": -0.018817083987158034,
+          "se_hc3": 0.023185493785245054,
+          "p_hc3": 0.41702769657633676,
+          "n": 1367,
+          "r2": 0.4756904348975265,
+          "aic_second_stage_lpm": 869.5745103213853,
+          "model": "second-stage linear probability model with HC3 standard errors",
+          "sample": "supported, strategically active firms"
+        },
+        "bp_innov": {
+          "coefficient": 0.05594461240766621,
+          "se_hc3": 0.026639695964122002,
+          "p_hc3": 0.03572471077666188,
+          "n": 1367,
+          "r2": 0.3946980276054435,
+          "aic_second_stage_lpm": 1249.5086158212034,
+          "model": "second-stage linear probability model with HC3 standard errors",
+          "sample": "supported, strategically active firms"
+        }
+      }
+    }
+  },
+  "model_comparison": {
+    "prod_innov": {
+      "published_baseline": {
+        "coefficient": 0.036123764262591174,
+        "se_hc3": 0.02497939197300909,
+        "p_hc3": 0.14813719354071697,
+        "n": 1365,
+        "r2": 0.37095369324338456,
+        "aic_second_stage_lpm": 1085.4289591747365,
+        "model": "second-stage linear probability model with HC3 standard errors",
+        "sample": "supported, strategically active firms"
+      },
+      "preferred_expanded": {
+        "coefficient": 0.008643684909038525,
+        "se_hc3": 0.023367553723829527,
+        "p_hc3": 0.7114561472936962,
+        "n": 1365,
+        "r2": 0.4670803155329941,
+        "aic_second_stage_lpm": 871.065349029021,
+        "model": "second-stage linear probability model with HC3 standard errors",
+        "sample": "supported, strategically active firms"
+      },
+      "coefficient_change_percentage_points": -2.748007935355265
+    },
+    "bp_innov": {
+      "published_baseline": {
+        "coefficient": 0.08398358519801918,
+        "se_hc3": 0.028991658519108825,
+        "p_hc3": 0.0037696726057453037,
+        "n": 1365,
+        "r2": 0.24981748773629708,
+        "aic_second_stage_lpm": 1515.8654028864635,
+        "model": "second-stage linear probability model with HC3 standard errors",
+        "sample": "supported, strategically active firms"
+      },
+      "preferred_expanded": {
+        "coefficient": 0.06220881475516771,
+        "se_hc3": 0.0270717329774875,
+        "p_hc3": 0.021566052344400538,
+        "n": 1365,
+        "r2": 0.39274170599120073,
+        "aic_second_stage_lpm": 1239.3558626883091,
+        "model": "second-stage linear probability model with HC3 standard errors",
+        "sample": "supported, strategically active firms"
+      },
+      "coefficient_change_percentage_points": -2.1774770442851477
+    }
+  },
+  "psm": {
+    "estimand": "ATT for aligned firms",
+    "propensity_model": "logit",
+    "covariates": [
+      "rd_active",
+      "firm_age",
+      "sme",
+      "log_employees",
+      "uncertainty",
+      "rnd_personnel",
+      "continuous_rd",
+      "external_rd",
+      "legal_corp",
+      "workforce_breadth",
+      "training_intensity",
+      "metro",
+      "explore_score",
+      "exploit_score",
+      "high_uncertainty",
+      "ambidextrous",
+      "ind_support_rate"
+    ],
+    "caliper": 0.05,
+    "matching_ratio": "1:1 nearest neighbour",
+    "replacement": true,
+    "treated_available": 1021,
+    "comparison_available": 344,
+    "matched_pairs": 1021,
+    "unique_comparison_firms": 253,
+    "max_comparison_reuse": 28,
+    "median_comparison_reuse": 3.0,
+    "effective_comparison_sample_size": 123.4973344390475,
+    "effective_total_sample_size": 1144.4973344390476,
+    "mean_abs_smd_before": 0.1728660583556913,
+    "mean_abs_smd_after": 0.06893413991061391,
+    "smd_before": {
+      "rd_active": 0.11819484674398686,
+      "firm_age": 0.040872001021648674,
+      "sme": 0.1580185512205109,
+      "log_employees": 0.15356613888253676,
+      "uncertainty": 0.37515547953371636,
+      "rnd_personnel": 0.10963462840148862,
+      "continuous_rd": 0.006298783841511102,
+      "external_rd": 0.25886694414784117,
+      "legal_corp": 0.1911328169301919,
+      "workforce_breadth": 0.43241112282161487,
+      "training_intensity": 0.41203451625374216,
+      "metro": 0.07067223229557318,
+      "explore_score": 0.01469631885204752,
+      "exploit_score": 0.28894875805725917,
+      "high_uncertainty": 0.21436199690488936,
+      "ambidextrous": 0.01674292150939493,
+      "ind_support_rate": 0.0771149346287988
+    },
+    "smd_after": {
+      "rd_active": 0.0049426071263938805,
+      "firm_age": 0.01641577572945747,
+      "sme": 0.057568751179156996,
+      "log_employees": 0.05934707482401251,
+      "uncertainty": 0.06609122148146158,
+      "rnd_personnel": 0.0705495901534239,
+      "continuous_rd": 0.12716290801788294,
+      "external_rd": 0.03689141538370737,
+      "legal_corp": 0.11983920741047777,
+      "workforce_breadth": 0.03851604585031497,
+      "training_intensity": 0.1055104755883184,
+      "metro": 0.09818863660311827,
+      "explore_score": 0.021813365586280376,
+      "exploit_score": 0.0585240867381325,
+      "high_uncertainty": 0.09792186202696439,
+      "ambidextrous": 0.11735668679154473,
+      "ind_support_rate": 0.07524066798978833
+    },
+    "att_with_replacement": {
+      "prod_innov": {
+        "att": 0.04407443682664056,
+        "cluster_robust_se_by_reused_control": 0.04440233284814108,
+        "p": 0.3208974450371409
+      },
+      "bp_innov": {
+        "att": 0.02742409402546524,
+        "cluster_robust_se_by_reused_control": 0.042502708810962825,
+        "p": 0.5187770619936367
+      }
+    },
+    "standard_error_method": "paired outcome differences with standard errors clustered by reused comparison-firm ID",
+    "no_replacement_sensitivity": {
+      "n_pairs": 306,
+      "caliper": 0.05,
+      "outcomes": {
+        "prod_innov": {
+          "att": -0.006535947712418295,
+          "se_hc3": 0.03823391253550849,
+          "p": 0.8642659526769039
+        },
+        "bp_innov": {
+          "att": 0.049019607843137254,
+          "se_hc3": 0.03965244137891489,
+          "p": 0.21637242411978652
+        }
+      }
+    }
+  },
+  "uncertainty": {
+    "period_constant": 0.3771346561643081,
+    "correlation_with_firm_uncertainty": 1.0000000000000007,
+    "interpretation": "Macro-calibrated exposure is a constant rescaling of firm-level uncertainty; it is not independently identified macroeconomic uncertainty.",
+    "outcomes": {
+      "prod_innov": {
+        "interaction": -0.0037698560998293135,
+        "se_hc3": 0.024920052566321096,
+        "p_hc3": 0.8797564107303825,
+        "n": 1365
+      },
+      "bp_innov": {
+        "interaction": 0.08678379279738216,
+        "se_hc3": 0.028847370829131355,
+        "p_hc3": 0.0026264632078996535,
+        "n": 1365
+      }
+    }
+  }
+}

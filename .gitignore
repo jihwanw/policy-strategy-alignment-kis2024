@@ -1,0 +1,11 @@
+# licensed microdata and anything derived at firm level
+data/*.xlsx
+data/*.xls
+data/*.csv
+data/*.parquet
+data/*.pdf
+data/*.hwp
+results/**/processed_data.csv
+__pycache__/
+*.pyc
+.DS_Store

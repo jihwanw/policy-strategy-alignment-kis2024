@@ -1,0 +1,102 @@
+{
+  "baseline_prod_innov": {
+    "coef": 0.036,
+    "p": 0.148,
+    "n": 1365
+  },
+  "baseline_bp_innov": {
+    "coef": 0.084,
+    "p": 0.004,
+    "n": 1365
+  },
+  "continuous_prod_innov": {
+    "coef": 0.021,
+    "p": 0.046,
+    "n": 1365
+  },
+  "continuous_bp_innov": {
+    "coef": 0.022,
+    "p": 0.066,
+    "n": 1365
+  },
+  "strict_prod_innov": {
+    "coef": 0.029,
+    "p": 0.61,
+    "n": 326
+  },
+  "strict_bp_innov": {
+    "coef": -0.129,
+    "p": 0.034,
+    "n": 326
+  },
+  "TopTerc_prod_innov": {
+    "coef": 0.038,
+    "p": 0.264,
+    "n": 774
+  },
+  "TopTerc_bp_innov": {
+    "coef": 0.154,
+    "p": 0.0,
+    "n": 774
+  },
+  "BotTerc_prod_innov": {
+    "coef": 0.002,
+    "p": 0.976,
+    "n": 239
+  },
+  "BotTerc_bp_innov": {
+    "coef": -0.122,
+    "p": 0.067,
+    "n": 239
+  },
+  "cont_interact_prod_innov": {
+    "coef": 0.0,
+    "p": 0.999,
+    "n": 1365
+  },
+  "cont_interact_bp_innov": {
+    "coef": 0.097,
+    "p": 0.002,
+    "n": 1365
+  },
+  "naive_prod_innov": {
+    "coef": 0.038,
+    "p": 0.129,
+    "n": 1365
+  },
+  "naive_bp_innov": {
+    "coef": 0.087,
+    "p": 0.003,
+    "n": 1365
+  },
+  "probit_prod_innov": {
+    "coef": 0.034,
+    "p": 0.12,
+    "n": 1365
+  },
+  "probit_bp_innov": {
+    "coef": 0.078,
+    "p": 0.002,
+    "n": 1365
+  },
+  "large_only_prod_innov": {
+    "coef": 0.063,
+    "p": 0.071,
+    "n": 747
+  },
+  "large_only_bp_innov": {
+    "coef": 0.082,
+    "p": 0.036,
+    "n": 747
+  },
+  "multi_prod_innov": {
+    "coef": 0.293,
+    "p": 0.0,
+    "n": 928
+  },
+  "multi_bp_innov": {
+    "coef": 0.443,
+    "p": 0.0,
+    "n": 928
+  }
+}

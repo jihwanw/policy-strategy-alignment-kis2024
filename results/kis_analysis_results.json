@@ -1,0 +1,24 @@
+{
+  "n_full": 4595,
+  "n_support": 1676,
+  "n_analysis": 1365,
+  "cronbach_alpha": 0.797,
+  "pca_pc1": 0.386,
+  "pca_pc2": 0.196,
+  "strategy_dist": {
+    "ambidextrous": 1760,
+    "passive": 1368,
+    "exploitation": 862,
+    "exploration": 605
+  },
+  "support_dist": {
+    "none": 2919,
+    "both": 1037,
+    "exploitation": 499,
+    "exploration": 140
+  },
+  "aligned_n": 1021,
+  "misaligned_n": 344,
+  "wald_chi2_metro": 0.5,
+  "pseudo_r2": 0.191
+}
