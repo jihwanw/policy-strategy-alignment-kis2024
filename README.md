@@ -51,6 +51,19 @@ causal effect, and the association is sensitive to how tax incentives are classi
 
 <!-- GLANCE:END -->
 
+## Archive and citation
+
+Archived release: **v1.0**, Zenodo DOI [10.5281/zenodo.25093589](https://doi.org/10.5281/zenodo.25093589). Please cite the
+article (https://doi.org/10.1016/j.techsoc.2026.103561) and, for the code, this archived release.
+
+## Manuscript
+
+The manuscript is not included in this repository. *Technology in Society* is a subscription journal whose author
+sharing policy places a journal-specific embargo on posting the accepted manuscript to repositories and other hosting
+platforms; read the published article at https://doi.org/10.1016/j.techsoc.2026.103561. The published article contains
+the proof-stage corrections documented in [`docs/LABEL_CORRECTIONS.md`](docs/LABEL_CORRECTIONS.md); no estimate, table
+value, sample size or conclusion changed at proof stage.
+
 ## Data (licensed; not redistributed)
 
 The analysis uses the 2024 Korean Innovation Survey (KIS), manufacturing sector, public-use microdata file
